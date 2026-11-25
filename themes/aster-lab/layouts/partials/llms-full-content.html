@@ -1,0 +1,73 @@
+# {{ site.Title }} — full site text
+
+{{ site.Params.description }}
+Lab: Multimodal & Resource-Adaptive Learning Lab (MoRAL)
+Director: Dr Ravi Shekhar
+Department: {{ site.Params.department }} (CSEE)
+University: {{ site.Params.university }}
+Contact: {{ site.Params.email }}
+Website: {{ site.BaseURL }}
+University profile: {{ site.Params.universityProfile }}
+
+## Research
+{{ range site.Data.research }}
+### {{ .title }}
+URL: {{ printf "research/#%s" .id | absURL }}
+Area: {{ .field }}
+{{ .description }}
+{{ range .questions }}- {{ . }}
+{{ end }}{{ end }}
+## People
+{{ range site.Data.team }}
+### {{ .name }}
+Group: {{ .group }}{{ with .collaborator_period }}; collaboration status: {{ . }}{{ end }}{{ if .ktp }}; KTP associate{{ end }}
+Role: {{ .role }}
+{{ with .focus }}Research: {{ . }}{{ end }}
+{{ with .bio }}Biography: {{ . }}{{ end }}
+{{ with .author }}{{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}Profile: {{ printf "authors/%s/" $slug | absURL }}{{ end }}
+{{ range .links }}{{ .label }}: {{ .url }}
+{{ end }}{{ end }}
+## Grants and funding
+{{ range site.Data.grants }}
+### {{ .title }}
+Funder: {{ .funder }}; Scheme: {{ .scheme }}
+Period: {{ .period }}; Status: {{ .status }}; Role: {{ .role }}
+{{ .summary }}
+{{ end }}
+## Publications
+{{ range site.Data.publications }}
+### {{ .title }}
+Authors: {{ .authors }}
+Year: {{ .year }}; Type: {{ .type }}
+Venue: {{ .journal }}
+Details: {{ .url | absURL }}
+BibTeX: {{ printf "publications/%s/cite.bib" .slug | absURL }}
+{{ with .doi }}DOI: {{ . }}
+{{ end }}{{ with .pdf }}Paper: {{ . }}
+{{ end }}{{ with .code }}Code: {{ . }}
+{{ end }}{{ with .dataset }}Dataset: {{ . }}
+{{ end }}{{ with .project }}Project: {{ . }}
+{{ end }}{{ end }}
+## News
+{{ range site.Data.news }}
+### {{ .title }}
+Date: {{ .date }}; Category: {{ .type }}
+URL: {{ .url | absURL }}
+{{ .summary }}
+{{ $page := site.GetPage (printf "/news/%s" .slug) }}{{ with $page }}{{ .Content | plainify | htmlUnescape }}{{ end }}
+{{ end }}
+{{ range slice "position" "outreach" }}
+{{ with site.GetPage . }}
+## {{ .Title }}
+URL: {{ .Permalink }}
+{{ .Content | plainify | htmlUnescape }}
+{{ end }}{{ end }}
+## Gallery
+{{ range site.Data.gallery }}
+### {{ .title }}
+{{ with .category }}Event: {{ . }}{{ end }}
+{{ with .location }}Location: {{ . }}{{ end }}
+Caption: {{ .caption }}
+Image description: {{ .alt }}
+Image: {{ .image | absURL }}
+{{ end }}

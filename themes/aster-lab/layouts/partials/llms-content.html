@@ -1,0 +1,29 @@
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+
+MoRAL means Multimodal & Resource-Adaptive Learning Lab. The lab is led by Dr Ravi Shekhar in the {{ site.Params.department }} (CSEE), {{ site.Params.university }}.
+Contact: {{ site.Params.email }}
+University profile: {{ site.Params.universityProfile }}
+
+## Main pages
+{{ range site.Menus.main }}
+- [{{ .Name }}]({{ .URL | absURL }})
+{{ end }}
+## Research directions
+{{ range site.Data.research }}
+- [{{ .title }}]({{ printf "research/#%s" .id | absURL }}): {{ .summary }}
+{{ end }}
+## Useful sections
+
+- [Current members]({{ "people/#current-members" | absURL }})
+- [Lab collaborators]({{ "people/#lab-collaborators" | absURL }})
+- [Postdoctoral fellowships]({{ "position/#postdoctoral-fellowships" | absURL }})
+- [Industry partnerships]({{ "outreach/#companies-and-industry-partners" | absURL }})
+- [Full text: research, people, grants, publications, news, joining guidance, outreach, and photo captions]({{ "llms-full.md" | absURL }})
+- [Complete BibTeX bibliography]({{ "publications/all-publications.bib" | absURL }})
+- [Sitemap]({{ "sitemap.xml" | absURL }})
+
+## Reading notes
+
+Publication years describe papers, not dates when collaborators joined or left the lab. Present/past collaborator status is maintained separately from publication history. Fellowship enquiries do not imply an advertised funded vacancy or guaranteed hosting. Gallery captions describe photographs; alt text describes their visible contents.

@@ -1,0 +1,395 @@
+---
+- name: Dr Ravi Shekhar
+  group: current
+  initials: RS
+  image: images/people/ravi-shekhar.jpg
+  author: https://shekharravi.github.io/author/ravi-shekhar/
+  role: Lab director · Lecturer
+  tone: sage
+  focus: Multimodal learning · multilingual NLP · conversational AI
+  bio: Ravi Shekhar is a Lecturer (Teaching & Research) in the School of Computer
+    Science and Electronic Engineering at the University of Essex. Previously, he
+    was a postdoctoral researcher at Queen Mary University of London on EMBEDDIA and
+    SoDeStream. He holds a PhD from the University of Trento and an MS by Research
+    from IIIT Hyderabad.
+  links:
+  - label: University profile
+    url: https://www.essex.ac.uk/people/SHEKH52208/Ravi-Shekhar
+  - label: CSEE
+    url: https://www.essex.ac.uk/departments/computer-science-and-electronic-engineering
+  - label: University of Essex
+    url: https://www.essex.ac.uk/
+  - label: Google Scholar
+    url: https://scholar.google.co.in/citations?hl=en&user=DaGXwicAAAAJ&view_op=list_works&sortby=pubdate
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/rshekhar/
+  - label: GitHub
+    url: https://github.com/shekharRavi
+- name: Yuchen Zhang
+  group: current
+  initials: YZ
+  image: images/people/yuchen-zhang.jpeg
+  author: https://shekharravi.github.io/author/yuchen-zhang/
+  role: Senior Research Officer
+  tone: peach
+  focus: Multilingual speech recognition · ELOQUENCE
+  links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/yuchen-zhang-447150284/
+  - label: GitHub
+    url: https://github.com/yuchen-zhang-essex
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=mACVkPIAAAAJ&hl=en
+- name: Charlotte Rush
+  group: current
+  initials: CR
+  author: https://shekharravi.github.io/author/charlotte-rush/
+  role: PhD researcher
+  tone: blue
+  focus: Data science for biodiversity conservation and nature recovery
+  links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/charlotte-rush-773919216/
+  image: images/people/charlotte-rush.jpg
+- name: Karthik Kolluri
+  group: current
+  ktp: true
+  also_current: true
+  initials: KK
+  image: images/people/ganesh-pavan-kartikeya-bharadwaj-kolluri.jpg
+  author: https://shekharravi.github.io/author/ganesh-pavan-kartikeya-bharadwaj-kolluri/
+  role: PhD researcher · KTP Associate (Hivedome)
+  tone: ochre
+  focus: Domain-aware knowledge distillation · efficient speech models
+  links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/karthik-bharadhwaj-1998kb/
+  - label: GitHub
+    url: https://github.com/KarthikKolluriKB
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=mIv1JY0AAAAJ&hl=en
+- name: Sam Adeniyi
+  group: current
+  initials: SA
+  author: https://shekharravi.github.io/author/sam-adeniyi/
+  role: PhD researcher
+  tone: peach
+  focus: Role-aware and explainable small language models
+  links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/sam-adeniyi/
+  image: images/people/sam-adeniyi.jpeg
+- name: Samara Souza
+  group: current
+  initials: SS
+  role: Visiting researcher
+  tone: peach
+  links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/samara-souza-226988144/
+  author: https://shekharravi.github.io/author/samara-souza/
+  image: images/people/samara-souza.jpeg
+- name: Isak Suleyman
+  group: current
+  initials: IS
+  author: https://shekharravi.github.io/author/isak-suleyman/
+  role: Integrated PhD researcher
+  tone: blue
+  focus: Context-aware social-media analysis
+  links:
+  - label: Homepage
+    url: https://www.essex.ac.uk/people/SULEY53101/isak-suleyman
+- name: Ogechukwu Kingsley Umeh
+  group: current
+  initials: OU
+  role: PhD researcher
+  tone: sage
+  focus: Financial intelligence
+  links:
+  - label: University profile
+    url: https://www.essex.ac.uk/people/UMEHO90100
+  author: https://shekharravi.github.io/author/ogechukwu-kingsley-umeh/
+- name: Abdul Wafeeq
+  group: past
+  ktp: false
+  initials: AW
+  author: https://shekharravi.github.io/author/abdul-wafeeq/
+  role: Former KTP Associate · Chorus
+  tone: sage
+  focus: Chorus Knowledge Transfer Partnership
+  links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/abdulwafeeqali/
+  image: images/people/abdul-wafeeq.png
+- name: Manisha Venkat
+  group: past
+  ktp: false
+  initials: MV
+  role: Former KTP Associate · Centerprise
+  tone: ochre
+  focus: Centerprise Knowledge Transfer Partnership
+  links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/mv9631/
+  author: https://shekharravi.github.io/author/manisha-venkat/
+  image: images/people/manisha-venkat.jpeg
+- name: Arkaitz Zubiaga
+  initials: AZ
+  tone: blue
+  group: collaborator
+  collaborator_period: past
+  role: Past collaborator
+  author: https://shekharravi.github.io/author/arkaitz-zubiaga/
+  image: images/people/arkaitz-zubiaga.jpg
+  links:
+  - label: Homepage
+    url: http://www.zubiaga.org/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=IUb-xxMAAAAJ&hl=en
+- name: Colin Perkins
+  initials: CP
+  tone: blue
+  group: collaborator
+  collaborator_period: past
+  role: Past collaborator
+  author: https://shekharravi.github.io/author/colin-perkins/
+  image: images/people/colin-perkins.jpg
+  links:
+  - label: Homepage
+    url: https://csperkins.org/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=0GDoTyMAAAAJ&hl=en
+- name: En-Shiun Annie Lee
+  initials: EA
+  tone: blue
+  group: collaborator
+  collaborator_period: present
+  role: Present collaborator
+  author: https://shekharravi.github.io/author/en-shiun-annie-lee/
+  image: images/people/en-shiun-annie-lee.jpeg
+  links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/drannielee/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=p9uaDWMAAAAJ&hl=en
+- name: Gareth Tyson
+  initials: GT
+  tone: sage
+  group: collaborator
+  collaborator_period: past
+  role: Past collaborator
+  author: https://shekharravi.github.io/author/gareth-tyson/
+  image: images/people/gareth-tyson.jpg
+  links:
+  - label: Homepage
+    url: https://tysong.github.io/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=91hmRA0AAAAJ&hl=en
+- name: Haralambos Mouratidis
+  initials: HM
+  tone: blue
+  group: collaborator
+  collaborator_period: present
+  role: Present collaborator
+  author: https://shekharravi.github.io/author/haralambos-mouratidis/
+  image: images/people/haralambos-mouratidis.jpeg
+  links:
+  - label: Homepage
+    url: https://www.essex.ac.uk/people/MOURA85708/Haris-Mouratidis
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=sw7Y1IAAAAAJ&hl=en
+- name: Ignacio Castro
+  initials: IC
+  tone: peach
+  group: collaborator
+  collaborator_period: past
+  role: Past collaborator
+  author: https://shekharravi.github.io/author/ignacio-castro/
+  image: images/people/ignacio-castro.jpg
+  links:
+  - label: Homepage
+    url: https://ignacio-castro.uk/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=WXj6ZtcAAAAJ&hl=en
+- name: Matthew Purver
+  group: collaborator
+  collaborator_period: past
+  initials: MP
+  image: images/people/matthew-purver.jpeg
+  author: https://shekharravi.github.io/author/matthew-purver/
+  role: Past collaborator
+  tone: blue
+  focus: Computational linguistics · Queen Mary University of London
+  links:
+  - label: Homepage
+    url: http://www.eecs.qmul.ac.uk/~mpurver/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=RlNm1d4AAAAJ&hl=en
+- name: Michael Kampouridis
+  initials: MK
+  tone: peach
+  group: collaborator
+  collaborator_period: present
+  role: Present collaborator
+  author: https://shekharravi.github.io/author/michael-kampouridis/
+  image: images/people/michael-kampouridis.jpg
+  links:
+  - label: Homepage
+    url: https://www.essex.ac.uk/people/KAMPO18201/Michael-Kampouridis
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=dJUJ8BwAAAAJ&hl=en
+- name: Monorama Swain
+  initials: MS
+  tone: ochre
+  group: collaborator
+  collaborator_period: present
+  role: Present collaborator
+  author: https://shekharravi.github.io/author/monorama-swain/
+  image: images/people/monorama-swain.jpg
+  links:
+  - label: Homepage
+    url: https://www.jku.at/en/institute-of-computational-perception/about-us/people/monorama-swain/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=btl-83cAAAAJ&hl=en
+- name: Patrick Healey
+  initials: PH
+  tone: ochre
+  group: collaborator
+  collaborator_period: past
+  role: Past collaborator
+  author: https://shekharravi.github.io/author/patrick-healey/
+  image: images/people/patrick-healey.jpg
+  links:
+  - label: Homepage
+    url: https://www.seresearch.qmul.ac.uk/chcc/people/phealey/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=5cjOswYAAAAJ&hl=en
+- name: Prashant Khare
+  initials: PK
+  tone: sage
+  group: collaborator
+  collaborator_period: past
+  role: Past collaborator
+  author: https://shekharravi.github.io/author/prashant-khare/
+  image: images/people/prashant-khare.jpg
+  links:
+  - label: Homepage
+    url: https://kmi.open.ac.uk/people/member/prashant-khare
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=lFpWMN4AAAAJ&hl=en
+- name: Senja Pollak
+  group: collaborator
+  collaborator_period: past
+  initials: SP
+  image: images/people/senja-pollak.jpeg
+  author: https://shekharravi.github.io/author/senja-pollak/
+  role: Past collaborator
+  tone: sage
+  focus: Language technology · Jožef Stefan Institute
+  links:
+  - label: Homepage
+    url: https://kt.ijs.si/senja_pollak/
+  - label: Homepage
+    url: http://kt.ijs.si/senja_pollak/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=ffQfesUAAAAJ&hl=en
+- name: Stephen McQuistin
+  initials: SM
+  tone: peach
+  group: collaborator
+  collaborator_period: past
+  role: Past collaborator
+  author: https://shekharravi.github.io/author/stephen-mcquistin/
+  links:
+  - label: Homepage
+    url: https://smcquistin.uk/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=vIEeFUcAAAAJ&hl=en
+- name: Surangika Ranathunga
+  initials: SR
+  tone: sage
+  group: collaborator
+  collaborator_period: past
+  role: Past collaborator
+  author: https://shekharravi.github.io/author/surangika-ranathunga/
+  image: images/people/surangika-ranathunga.jpeg
+  links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/surangika-ranathunga-8b723817/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=TB4RYToAAAAJ&hl=en
+- name: Vanja M Karan
+  group: collaborator
+  collaborator_period: present
+  initials: VK
+  image: images/people/vanja-m-karan.jpeg
+  author: https://shekharravi.github.io/author/vanja-m-karan/
+  role: Present collaborator
+  tone: ochre
+  focus: Organisational communication · responsible NLP
+  links:
+  - label: Homepage
+    url: https://takelab.fer.hr/mladen/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=9aZfJjQAAAAJ&hl=en
+- name: Yunfei Long
+  author: https://shekharravi.github.io/author/yunfei-long/
+  initials: YL
+  tone: ochre
+  group: collaborator
+  collaborator_period: past
+  role: Past collaborator
+  image: images/people/yunfei-long.jpg
+  links:
+  - label: Homepage
+    url: https://yunfeilongpoly.github.io/personalprofile.html
+- name: Raffaella Bernardi
+  group: collaborator
+  collaborator_period: past
+  initials: RB
+  author: https://shekharravi.github.io/author/raffaella-bernardi/
+  role: Past collaborator
+  tone: sage
+  image: images/people/raffaella-bernardi.jpeg
+  links:
+  - label: Homepage
+    url: http://disi.unitn.it/~bernardi/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=bMavvosAAAAJ&hl=en
+- name: Raquel Fernández
+  group: collaborator
+  collaborator_period: past
+  initials: RF
+  author: https://shekharravi.github.io/author/raquel-fernandez/
+  role: Past collaborator
+  tone: blue
+  image: images/people/raquel-fernandez.jpg
+  links:
+  - label: Homepage
+    url: https://staff.fnwi.uva.nl/r.fernandezrovira/
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=XbosWYQAAAAJ&hl=en
+- name: Rishemjit Kaur
+  group: collaborator
+  collaborator_period: past
+  initials: RK
+  author: https://shekharravi.github.io/author/rishemjit-kaur/
+  role: Past collaborator
+  tone: sage
+  image: images/people/rishemjit-kaur.jpg
+  links:
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=GH809NUAAAAJ&hl=en
+- name: Reginaldo Santos
+  group: collaborator
+  collaborator_period: present
+  initials: RS
+  role: Present collaborator
+  tone: blue
+  links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/reginaldo-santos-455b902ba/
+  - label: Google Scholar
+    url: https://scholar.google.co.in/citations?hl=en&user=O6dZgfgAAAAJ
+  author: https://shekharravi.github.io/author/reginaldo-santos/
+  image: images/people/reginaldo-santos.jpg

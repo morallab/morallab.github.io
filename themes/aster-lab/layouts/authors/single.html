@@ -1,0 +1,37 @@
+{{ define "main" }}
+{{ $authorName := .Title }}
+{{ $source := .Params.source }}
+{{ $profiles := where site.Data.team "author" $source }}
+<section class="page shell author-page">
+  <a class="author-back" href="{{ "authors/" | relURL }}">← All authors</a>
+  <div class="author-hero">
+    {{ if gt (len $profiles) 0 }}
+      {{ $profile := index $profiles 0 }}
+      <div class="author-avatar{{ if $profile.image }} has-photo{{ end }}"{{ with $profile.image }} role="img" aria-label="Portrait of {{ $authorName }}" style="background-image:url('{{ . | relURL }}')"{{ end }}>{{ if not $profile.image }}{{ substr $authorName 0 1 }}{{ end }}</div>
+      <div><p class="kicker">{{ $profile.role }}</p><h1>{{ $authorName }}</h1>{{ if ne $profile.group "collaborator" }}<p class="author-focus">{{ with $profile.bio }}{{ . }}{{ else }}{{ $profile.focus }}{{ end }}</p>{{ end }}{{ with index site.Data.author_links $authorName }}<div class="person-links">{{ with .universityProfile }}<a href="{{ . }}" target="_blank" rel="noopener">University profile ↗</a>{{ end }}{{ with .department }}<a href="{{ . }}" target="_blank" rel="noopener">CSEE ↗</a>{{ end }}{{ with .university }}<a href="{{ . }}" target="_blank" rel="noopener">University of Essex ↗</a>{{ end }}{{ with .homepage }}<a href="{{ . }}" target="_blank" rel="noopener">Homepage ↗</a>{{ end }}{{ with .scholar }}<a href="{{ . }}" target="_blank" rel="noopener">Google Scholar ↗</a>{{ end }}</div>{{ end }}</div>
+    {{ else }}
+      <div class="author-avatar">{{ substr $authorName 0 1 }}</div>
+      <div><p class="kicker">Publication author</p><h1>{{ $authorName }}</h1><p class="author-focus">Browse publications associated with this author in the MoRAL bibliography.</p>{{ with index site.Data.author_links $authorName }}<div class="person-links">{{ with .universityProfile }}<a href="{{ . }}" target="_blank" rel="noopener">University profile ↗</a>{{ end }}{{ with .department }}<a href="{{ . }}" target="_blank" rel="noopener">CSEE ↗</a>{{ end }}{{ with .university }}<a href="{{ . }}" target="_blank" rel="noopener">University of Essex ↗</a>{{ end }}{{ with .homepage }}<a href="{{ . }}" target="_blank" rel="noopener">Homepage ↗</a>{{ end }}{{ with .scholar }}<a href="{{ . }}" target="_blank" rel="noopener">Google Scholar ↗</a>{{ end }}</div>{{ end }}</div>
+    {{ end }}
+  </div>
+
+  {{ with .Content }}<section class="news-detail-copy author-biography">{{ . }}</section>{{ end }}
+  {{ $count := 0 }}{{ range site.Data.publications }}{{ if in (split .authors ", ") $authorName }}{{ $count = add $count 1 }}{{ end }}{{ end }}
+  <section class="author-publications">
+    <div class="people-section-heading"><p class="kicker">Research output</p><h2>{{ $count }} {{ if eq $count 1 }}publication{{ else }}publications{{ end }}</h2></div>
+    <div class="citation-list">
+      {{ range site.Data.publications }}
+      {{ if in (split .authors ", ") $authorName }}
+      <article class="citation-entry">
+        <span class="pub-doc-icon" aria-hidden="true">▤</span>
+        <div class="citation-copy">
+          <p class="citation-line"><span class="citation-authors">{{ range $index, $coauthor := split .authors ", " }}{{ if $index }}, {{ end }}{{ with index site.Data.authors $coauthor }}{{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}<a href="{{ printf "authors/%s/" $slug | relURL }}">{{ $coauthor }}</a>{{ else }}{{ $coauthor }}{{ end }}{{ end }}</span> ({{ .year }}). <a class="citation-title" href="{{ .url | relURL }}">{{ .title }}</a>. <em>{{ .journal }}</em>.</p>
+          <div class="citation-actions"><a href="{{ .url | relURL }}">Details</a></div>
+        </div>
+      </article>
+      {{ end }}
+      {{ end }}
+    </div>
+  </section>
+</section>
+{{ end }}

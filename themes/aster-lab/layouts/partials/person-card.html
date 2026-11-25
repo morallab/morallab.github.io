@@ -1,0 +1,15 @@
+{{ $person := . }}
+<article class="person-card reveal">
+  {{ with .author }}
+    {{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}
+    <a class="person-avatar-link" href="{{ printf "authors/%s/" $slug | relURL }}" aria-label="View {{ $person.name }} profile">
+      <div class="avatar avatar-{{ $person.tone }}{{ if $person.image }} has-photo{{ end }}"{{ with $person.image }} role="img" aria-label="Portrait of {{ $person.name }}" style="background-image:url('{{ . | relURL }}')"{{ end }}>{{ if not $person.image }}<span>{{ $person.initials }}</span>{{ end }}</div>
+    </a>
+  {{ else }}
+    <div class="avatar avatar-{{ .tone }}{{ if .image }} has-photo{{ end }}"{{ with .image }} role="img" aria-label="Portrait of {{ $person.name }}" style="background-image:url('{{ . | relURL }}')"{{ end }}>{{ if not .image }}<span>{{ .initials }}</span>{{ end }}</div>
+  {{ end }}
+  <p class="person-role">{{ .role }}</p>
+  <h3>{{ with .author }}{{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}<a href="{{ printf "authors/%s/" $slug | relURL }}">{{ $person.name }}</a>{{ else }}{{ .name }}{{ end }}</h3>
+  {{ with .focus }}<p>{{ . }}</p>{{ end }}
+  {{ with .links }}<div class="person-links">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</div>{{ end }}
+</article>

@@ -1,0 +1,12 @@
+<header class="reference-header">
+  <nav class="reference-nav" aria-label="Main navigation">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span><b>Toggle navigation</b>
+    </button>
+    <div id="site-nav" class="site-nav">
+      {{ range site.Menus.main }}
+      <a href="{{ .URL | relURL }}" {{ if $.IsMenuCurrent "main" . }}aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{ end }}
+    </div>
+  </nav>
+</header>

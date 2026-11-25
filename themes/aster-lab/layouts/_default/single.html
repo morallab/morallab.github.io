@@ -1,0 +1,9 @@
+{{ define "main" }}
+<article class="page shell narrow">
+  {{ partial "back-link.html" (dict "label" "Back to home" "url" "/") }}
+  <p class="kicker">{{ .Section }}</p>
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="page-dek">{{ . }}</p>{{ end }}
+  <div class="prose">{{ .Content }}</div>
+</article>
+{{ end }}

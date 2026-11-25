@@ -1,0 +1,55 @@
+{{ define "main" }}
+<section class="page shell research-page">
+  {{ partial "back-link.html" (dict "label" "Back to home" "url" "/") }}
+  <header class="research-page-header">
+    <h1 id="research" data-section-link>{{ .Title }}</h1>
+    <nav class="research-page-nav" aria-label="Research page sections">
+      <a href="#grants-title">Grants &amp; funding</a>
+      <a href="#research-directions">Research directions</a>
+      <a href="{{ "publications/" | relURL }}">Publications →</a>
+    </nav>
+  </header>
+
+  <section class="grants-section" aria-labelledby="grants-title">
+    <div class="grants-heading">
+      <div><h2 id="grants-title">Grants & funding</h2></div>
+      <p>Our research is supported by <a href="https://www.ukri.org/councils/innovate-uk/">Innovate UK</a> (<a href="https://www.ukri.org/">UKRI</a>) and <a href="https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en">Horizon Europe</a>.</p>
+    </div>
+    <div class="grant-list">
+      {{ range site.Data.grants }}
+      <article class="grant-card reveal">
+        <div class="grant-meta">
+          <span class="grant-status {{ if eq .status "Active" }}is-active{{ end }}">{{ .status }}</span>
+          <span>{{ .period }}</span>
+        </div>
+        <div class="grant-main">
+          <p class="grant-funder">{{ with .funder_url }}<a href="{{ . }}">{{ end }}{{ .funder }}{{ if .funder_url }}</a>{{ end }} · {{ with .scheme_url }}<a href="{{ . }}">{{ end }}{{ .scheme }}{{ if .scheme_url }}</a>{{ end }}</p>
+          <h3>{{ .title }}</h3>
+          <p>{{ .summary }}</p>
+        </div>
+        <dl class="grant-details">
+          <div><dt>Role</dt><dd>{{ .role }}</dd></div>
+        </dl>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+
+
+  <section class="research-directions-section" aria-labelledby="research-directions">
+    <div class="directions-heading"><h2 id="research-directions">Research directions</h2></div>
+    <div class="research-list-page compact-research-list">
+      {{ range $i, $item := site.Data.research }}
+      <article id="{{ $item.id }}" class="research-detail reveal">
+        {{ if $item.image }}
+        <img class="research-direction-image" src="{{ $item.image | relURL }}" alt="{{ $item.image_alt }}" loading="lazy">
+        {{ else }}<div class="research-art art-{{ add $i 1 }}"><span>{{ printf "%02d" (add $i 1) }}</span><i></i><i></i><i></i></div>{{ end }}
+        <div><p class="card-type">{{ $item.field }}</p><h2>{{ $item.title }}</h2><p>{{ $item.description }}</p><ul>{{ range $item.questions }}<li>{{ . }}</li>{{ end }}</ul></div>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+
+
+</section>
+{{ end }}

@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{ $matches := where site.Data.news "slug" .Params.news_slug }}
+{{ $item := index $matches 0 }}
+<article class="page shell news-detail-page">
+  <a class="page-back" href="{{ "news/" | relURL }}">← Back to news</a>
+  <p class="kicker">{{ $item.type }}</p>
+  <h1>{{ $item.title }}</h1>
+  <time datetime="{{ $item.date }}">{{ with $item.date_label }}{{ . }}{{ else }}{{ time.Format "02 Jan 2006" $item.date }}{{ end }}</time>
+  <div class="news-detail-copy">{{ if .Content }}{{ .Content }}{{ else }}<p>{{ $item.summary }}</p>{{ end }}</div>
+</article>
+{{ end }}

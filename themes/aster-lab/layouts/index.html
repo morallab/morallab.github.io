@@ -1,0 +1,52 @@
+{{ define "main" }}
+<section class="reference-hero">
+  <div class="reference-shell hero-inner">
+    <div class="reference-hero-copy">
+      <p class="mono-intro">Welcome to</p>
+      <h1>MoRAL Lab</h1>
+      <p class="lab-expansion">Multimodal & Resource‑Adaptive Learning Lab</p>
+      <p class="hero-summary">Led by <a href="{{ site.Params.universityProfile }}">Dr Ravi Shekhar</a> at the <a href="https://www.essex.ac.uk/departments/computer-science-and-electronic-engineering">School of Computer Science and Electronic Engineering (CSEE)</a>, <a href="https://www.essex.ac.uk/">University of Essex</a>, MoRAL studies how AI systems understand language, speech, images, and video across languages and communities. Our research spans multimodal understanding, multilingual and low-resource NLP, efficient speech and language models, fair and culturally aware AI, and organizational communication and decision making. We develop datasets, methods, and evaluations to investigate what models learn, where they fail, and how they can work more reliably under real-world constraints.</p>
+    </div>
+    <div class="reference-profile">
+      <div class="reference-photo" role="img" aria-label="Dr Ravi Shekhar, founder of MoRAL Lab"></div>
+      <div class="circle-links" aria-label="Research profiles">
+        <a href="mailto:{{ site.Params.email }}" aria-label="Email">@</a>
+        <a href="{{ site.Params.scholar }}" aria-label="Google Scholar">G</a>
+        <a href="{{ site.Params.semanticScholar }}" aria-label="Semantic Scholar">S</a>
+        <a href="{{ site.Params.github }}" aria-label="GitHub">GH</a>
+        <a href="{{ site.Params.linkedin }}" aria-label="LinkedIn">in</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reference-shell reference-news">
+  <p class="section-label">Latest</p>
+  <h2 id="news">News</h2>
+  {{ with index site.Data.news 0 }}
+  <a class="reference-news-card" href="{{ .url | relURL }}">
+    <span class="news-badge">{{ .type }} · {{ with .date_label }}{{ . }}{{ else }}{{ time.Format "Jan 2006" .date }}{{ end }}</span>
+    <p><strong>{{ .title }}</strong> {{ .summary }}</p>
+    <span class="news-cta">Read update <b>↗</b></span>
+  </a>
+  {{ end }}
+  <a class="reference-news-card" href="{{ "position/" | relURL }}">
+    <span class="news-badge">Join Us</span>
+    <p><strong>Interested in multilingual, multimodal, or resource-adaptive learning?</strong> Explore PhD study, postdoctoral fellowships, and research visits, and find out how to get in touch.</p>
+    <span class="news-cta">Opportunities <b>→</b></span>
+  </a>
+  <div class="browse-news-wrap"><a class="browse-news-link" href="{{ "news/" | relURL }}">Browse all news <span>→</span></a></div>
+</section>
+
+<section class="reference-shell reference-explore">
+  <p class="section-label">Explore</p>
+  <h2 id="a-closer-look">A closer look</h2>
+  <p class="explore-intro">The people, research programmes, publications, and work beyond the lab.</p>
+  <div class="reference-card-grid">
+    <a class="reference-card" href="{{ "people/" | relURL }}"><span class="card-orbit orbit-one"></span><div><p>The Group</p><h3 id="people">People</h3><p>Meet MoRAL researchers, associates, alumni, and collaborators.</p><span>View the group <b>→</b></span></div></a>
+    <a class="reference-card" href="{{ "research/" | relURL }}"><span class="card-orbit orbit-two"></span><div><p>The Work</p><h3 id="research">Research</h3><p>Multimodal and multilingual AI, efficient models, fairness, and organizational communication.</p><span>Explore research <b>→</b></span></div></a>
+    <a class="reference-card" href="{{ "publications/" | relURL }}"><span class="card-orbit orbit-three"></span><div><p>Papers</p><h3 id="publications">Publications</h3><p>Papers on speech, language, vision, fairness, and organizational communication.</p><span>All publications <b>→</b></span></div></a>
+    <a class="reference-card" href="{{ "outreach/" | relURL }}"><span class="card-orbit orbit-four"></span><div><p>Beyond the lab</p><h3 id="outreach">Outreach</h3><p>Collaboration, mentoring, open research, and public engagement.</p><span>Take a look <b>→</b></span></div></a>
+  </div>
+</section>
+{{ end }}

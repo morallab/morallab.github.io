@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="page shell">
+  {{ partial "back-link.html" (dict "label" "Back to home" "url" "/") }}
+  <div class="page-head"><div><p class="kicker">Field notes</p><h1>{{ .Title }}</h1></div><p class="page-dek">{{ .Description }}</p></div>
+  <div class="news-list full">
+    {{ range site.Data.news }}
+    <article class="news-row reveal"><time datetime="{{ .date }}">{{ with .date_label }}{{ . }}{{ else }}{{ time.Format "02 Jan 2006" .date }}{{ end }}</time><div><p class="news-type">{{ .type }}</p><h3>{{ .title }}</h3><p>{{ .summary }}</p></div><a href="{{ .url | relURL }}" aria-label="Read {{ .title }}">↗</a></article>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

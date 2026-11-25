@@ -1,0 +1,7 @@
+{{ define "main" }}
+<section class="page shell opportunity-page">
+  {{ partial "back-link.html" (dict "label" "Back to home" "url" "/") }}
+  <div class="page-head"><div><p class="kicker">Beyond the lab</p><h1>{{ .Title }}</h1></div><p class="page-dek">{{ .Description }}</p></div>
+  <div class="source-content">{{ .Content }}</div>
+</section>
+{{ end }}

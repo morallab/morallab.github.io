@@ -1,0 +1,435 @@
+---
+- year: 2026
+  type: preprint
+  journal: arXiv preprint arXiv:2610.08604
+  title: 'InterCorrect: Intersection-Aware Correction of Demographic Model Merging
+    for Fair ASR'
+  authors: Ashley E. Bravo-Bravo, Yuchen Zhang, Haralambos Mouratidis, Ravi Shekhar,
+    Monorama Swain
+  url: publications/bravo-bravo-etal-2026-intercorrect/
+  slug: bravo-bravo-etal-2026-intercorrect
+  pdf: https://arxiv.org/pdf/2610.08604
+  doi: https://doi.org/10.48550/arXiv.2610.08604
+- year: 2026
+  type: workshop
+  journal: 'Proceedings of the IMPACT-SPEECH Workshop: Identifying, Measuring, Preventing,
+    and Assessing Consequences of Bias in Speech LLMs'
+  title: 'Pruning for Efficiency, Paying in Fairness: Demographic Disparities in Pruned
+    Speech-LLMs'
+  authors: Ganesh Pavan Kartikeya Bharadwaj Kolluri, Michael Kampouridis, Ravi Shekhar
+  url: publications/kolluri-etal-2026-pruning/
+  slug: kolluri-etal-2026-pruning
+  pdf: https://aclanthology.org/2026.impactspeech-1.7.pdf
+  doi: https://doi.org/10.18653/2026.impactspeech-1.7
+- year: 2026
+  type: conference
+  journal: Proceedings of the Fifteenth Language Resources and Evaluation Conference
+    (LREC 2026)
+  title: 'Speak in Context: Multilingual ASR with Speech–Context Alignment via Contrastive
+    Learning'
+  authors: Yuchen Zhang, Haralambos Mouratidis, Ravi Shekhar
+  url: publications/zhang-etal-2026-speak/
+  slug: zhang-etal-2026-speak
+  code: https://github.com/yuchen-zhang-essex/Context-Aware_ASR
+  project: https://eloquenceai.eu/
+- year: 2026
+  type: conference
+  journal: Proceedings of the 19th Conference of the European Chapter of the Association
+    for Computational Linguistics (EACL 2026)
+  title: 'Language Family Matters: Evaluating LLM-Based ASR Across Linguistic Boundaries'
+  authors: Yuchen Zhang, Ravi Shekhar, Haralambos Mouratidis
+  url: publications/zhang-etal-2026-language/
+  slug: zhang-etal-2026-language
+  pdf: https://arxiv.org/abs/2601.18899
+  project: https://eloquenceai.eu/
+- year: 2026
+  type: conference
+  journal: Proceedings of the Fifteenth Language Resources and Evaluation Conference
+    (LREC 2026)
+  title: 'OasisSimp: An Open-source Asian-English Sentence Simplification Dataset'
+  authors: Hannah Liu, Muxin Tian, Iqra Ali, Haonan Gao, Qiaoyiwen Wu, Blair Yang,
+    Uthayasanker Thayasivam, En-Shiun Annie Lee, Pakawat Nakwijit, Surangika Ranathunga,
+    Ravi Shekhar
+  url: publications/liu-etal-2026-oasissimp/
+  slug: liu-etal-2026-oasissimp
+  project: https://OasisSimpDataset.github.io/
+- year: 2026
+  type: workshop
+  journal: 'Proceedings of Speakable: Speech Language Models in Low-Resource Settings
+    (LREC Workshop)'
+  title: 'On the Role of Encoder Depth: Pruning Whisper and LoRA Fine-Tuning in SLAM-ASR'
+  authors: Ganesh Pavan Kartikeya Bharadwaj Kolluri, Michael Kampouridis, Ravi Shekhar
+  url: publications/kolluri-etal-2026-on/
+  slug: kolluri-etal-2026-on
+  code: https://github.com/KarthikKolluriKB/SLAM-ASR-Encoder-Pruning-LoRA
+  project: https://eloquenceai.eu/
+- year: 2026
+  type: preprint
+  journal: arXiv preprint arXiv:2610.35846
+  title: 'Preserve to Expand: Source-Aware Adaptation and Model Merging for Multilingual
+    LLM-Based ASR'
+  authors: Yuchen Zhang, Haralambos Mouratidis, Ravi Shekhar
+  url: publications/zhang-etal-2026-preserve/
+  slug: zhang-etal-2026-preserve
+  pdf: https://arxiv.org/pdf/2610.35846
+  doi: https://doi.org/10.48550/arXiv.2610.35846
+- year: 2026
+  type: conference
+  journal: Proceedings of the 34th ACM International Conference on Multimedia (ACM
+    MM 2026)
+  title: 'CLARA: Clip-Level Multimodal Alignment with VLM-Derived Rationales for Hateful
+    Video Detection'
+  authors: Yuchen Zhang, Shuang Dai, Zeyu Fu, Yunfei Long, Ravi Shekhar, Haralambos
+    Mouratidis
+  url: publications/zhang-etal-2026-clara/
+  slug: zhang-etal-2026-clara
+  pdf: https://arxiv.org/pdf/2608.15905
+  code: https://github.com/yuchenzhang-1/CLARA
+  doi: https://doi.org/10.1145/3767308.3836438
+- year: 2026
+  type: conference
+  journal: IEEE Spoken Language Technology Workshop (SLT 2026)
+  title: 'CARD: Cross-component Audio Representation Distillation for Encoder-Free
+    Audio Captioning'
+  authors: Ganesh Pavan Kartikeya Bharadwaj Kolluri, Yuchen Zhang, Michael Kampouridis,
+    Ravi Shekhar
+  url: publications/kolluri-etal-2026-card/
+  slug: kolluri-etal-2026-card
+  pdf: https://arxiv.org/pdf/2607.04619
+- year: 2025
+  type: article
+  journal: ACM Transactions on Asian and Low-Resource Language Information Processing
+  title: 'SiTSE: Sinhala Text Simplification Dataset and Evaluation'
+  authors: Surangika Ranathunga, Rumesh Sirithunga, Himashi Rathnayake, Lahiru de
+    Silva, Thamindu Aluthwala, Saman Peramuna, Ravi Shekhar
+  url: publications/ranathunga-etal-2025-sitse/
+  doi: https://doi.org/10.1145/3723160
+  slug: ranathunga-etal-2025-sitse
+  pdf: https://dl.acm.org/doi/10.1145/3723160
+  project: https://github.com/brainsharks-fyp17/Sinhala-Text-Simplification-Dataset-and-Evaluation
+- year: 2025
+  type: conference
+  journal: 'Proceedings of the 63rd Annual Meeting of the Association for Computational
+    Linguistics (Volume 1: Long Papers)'
+  title: 'Addressing Blind Guessing: Calibration of Selection Bias in Multiple-Choice
+    Question Answering by Video Language Models'
+  authors: Olga Loginova, Oleksandr Bezrukov, Ravi Shekhar, Alexey Kravets
+  url: publications/loginova-etal-2025-addressing/
+  slug: loginova-etal-2025-addressing
+  pdf: https://aclanthology.org/2025.acl-long.162.pdf
+  code: https://github.com/ologin/BOLD
+- year: 2025
+  type: preprint
+  journal: arXiv preprint arXiv:2503.03005
+  title: Will I Get Hate Speech Predicting the Volume of Abusive Replies before Posting
+    in Social Media
+  authors: Raneem Alharthi, Rajwa Alharthi, Ravi Shekhar, Aiqi Jiang, Arkaitz Zubiaga
+  url: publications/alharthi-etal-2025-will/
+  slug: alharthi-etal-2025-will
+  pdf: https://arxiv.org/pdf/2503.03005
+  doi: https://doi.org/10.48550/arXiv.2503.03005
+- year: 2024
+  type: article
+  journal: World Wide Web
+  title: Use of prompt-based learning for code-mixed and code-switched text classification
+  authors: Pasindu Udawatta, Indunil Udayangana, Chathulanka Gamage, Ravi Shekhar,
+    Surangika Ranathunga
+  url: publications/udawatta-etal-2024-use/
+  doi: https://doi.org/10.1007/s11280-024-01302-2
+  slug: udawatta-etal-2024-use
+  pdf: https://link.springer.com/article/10.1007/s11280-024-01302-2
+- year: 2024
+  type: article
+  journal: Frontiers in Psychology
+  title: 'Power and Vulnerability: Managing Sensitive Language in Organisational Communication'
+  authors: Patrick Healey, Prashant Khare, Ignacio Castro, Gareth Tyson, Vanja M Karan,
+    Ravi Shekhar, Stephen McQuistin, Colin Perkins, Matthew Purver
+  url: publications/healey-etal-2024-power/
+  doi: https://doi.org/10.3389/fpsyg.2023.1266425
+  slug: healey-etal-2024-power
+  project: https://sodestream.github.io/
+- year: 2024
+  type: conference
+  journal: Proceedings of the 18th International AAAI Conference on Web and Social
+    Media (ICWSM)
+  title: 'Making the Pick: Understanding Professional Editor Comment Curation in Online
+    News'
+  authors: Yupeng He, Yimeng Gu, Ravi Shekhar, Ignacio Castro, Gareth Tyson
+  url: publications/he-etal-2024-pick/
+  slug: he-etal-2024-pick
+  project: https://sodestream.github.io/
+- year: 2024
+  type: conference
+  journal: Proceedings of the 2024 Joint International Conference on Computational
+    Linguistics, Language Resources and Evaluation (LREC-COLING)
+  title: Denoising Labeled Data for Comment Moderation Using Active Learning
+  authors: Andraž Pelicon, Vanja M Karan, Ravi Shekhar, Matthew Purver, Senja Pollak
+  url: publications/pelicon-etal-2024-denoising/
+  slug: pelicon-etal-2024-denoising
+  dataset: https://github.com/shekharRavi/Denoising-Labeled-Data-for-Comment-Moderation-Using-Active-Learning-LREC-COLING-2024
+- year: 2023
+  type: article
+  journal: IEEE Access
+  title: 'Target-Oriented Investigation of Online Abusive Attacks: A Dataset and Analysis'
+  authors: Raneem Alharthi, Rajwa Alharthi, Ravi Shekhar, Arkaitz Zubiaga
+  url: publications/alharthi-etal-2023-target-oriented/
+  doi: https://doi.org/10.1109/ACCESS.2023.3289148
+  slug: alharthi-etal-2023-target-oriented
+  pdf: https://ieeexplore.ieee.org/document/10160004
+  code: https://github.com/RaneemAlharthi/Online-Abusive-Attacks-OAA-Dataset
+- year: 2023
+  type: conference
+  journal: Proceedings of the 33rd Annual Meeting of the Society for Text and Discourse
+    (ST&D 2023)
+  title: 'Power and Vulnerability: Managing Sensitive Language in Organisational Communication'
+  authors: Patrick Healey, Prashant Khare, Ignacio Castro, Gareth Tyson, Vanja M Karan,
+    Ravi Shekhar, Stephen McQuistin, Colin Perkins, Matthew Purver
+  url: publications/healey-etal-2023-power/
+  slug: healey-etal-2023-power
+  project: https://sodestream.github.io/
+- year: 2023
+  type: article
+  journal: ACM Computing Surveys
+  title: 'Neural Machine Translation for Low-resource Languages: A Survey'
+  authors: Surangika Ranathunga, En-Shiun Annie Lee, Marjana Prifti Skenduli, Ravi
+    Shekhar, Mehreen Alam, Rishemjit Kaur
+  url: publications/ranathunga-etal-2023-neural/
+  doi: https://doi.org/10.1145/3567592
+  slug: ranathunga-etal-2023-neural
+  pdf: https://doi.org/10.1145/3567592
+- year: 2023
+  type: conference
+  journal: 'Findings of the Association for Computational Linguistics: ACL 2023'
+  title: 'LEDA: a Large-Organization Email-Based Decision-Dialogue-Act Analysis Dataset'
+  authors: Vanja M Karan, Prashant Khare, Ravi Shekhar, Stephen McQuistin, Ignacio
+    Castro, Gareth Tyson, Colin Perkins, Patrick Healey, Matthew Purver
+  url: publications/karan-etal-2023-leda/
+  slug: karan-etal-2023-leda
+  pdf: https://aclanthology.org/2023.findings-acl.378.pdf
+  code: https://github.com/sodestream/acl2023-email-da-dataset
+  project: https://sodestream.github.io/
+- year: 2023
+  type: conference
+  journal: 'Proceedings of the 61st Annual Meeting of the Association for Computational
+    Linguistics (Volume 2: Short Papers)'
+  title: Tracing Linguistic Markers of Influence in a Large Online Organisation
+  authors: Prashant Khare, Ravi Shekhar, Vanja M Karan, Stephen McQuistin, Colin Perkins,
+    Ignacio Castro, Gareth Tyson, Patrick Healey, Matthew Purver
+  url: publications/khare-etal-2023-tracing/
+  slug: khare-etal-2023-tracing
+  pdf: https://aclanthology.org/2023.acl-short.8.pdf
+  code: https://github.com/sodestream/acl2023-tracing-linguistic-markers
+  project: https://sodestream.github.io/
+- year: 2022
+  type: conference
+  journal: 'Findings of the Association for Computational Linguistics: AACL-IJCNLP
+    2022'
+  title: 'CoRAL: a Context-aware Croatian Abusive Language Dataset'
+  authors: Ravi Shekhar, Vanja M Karan, Matthew Purver
+  url: publications/shekhar-etal-2022-coral/
+  slug: shekhar-etal-2022-coral
+  pdf: https://aclanthology.org/2022.findings-aacl.21.pdf
+  code: https://github.com/shekharRavi/CoRAL-dataset-Findings-of-the-ACL-AACL-IJCNLP-2022
+  project: http://embeddia.eu
+- year: 2022
+  type: conference
+  journal: Proceedings of the Thirteenth Language Resources and Evaluation Conference
+  title: 'CWID-hi: A Dataset for Complex Word Identification in Hindi Text'
+  authors: Gayatri Venugopal, Dhanya Pramod, Ravi Shekhar
+  url: publications/venugopal-etal-2022-cwid/
+  slug: venugopal-etal-2022-cwid
+  pdf: https://aclanthology.org/2022.lrec-1.604.pdf
+  project: https://zenodo.org/record/5229160
+- year: 2021
+  type: workshop
+  journal: Proceedings of the EACL Workshop on News Media Content Analysis and Automated
+    Report Generation
+  title: 'Zero-shot Cross-lingual Content Filtering: Offensive Language and Hate Speech
+    Detection'
+  authors: Andraž Pelicon, Ravi Shekhar, Matej Martinc, Blaž Škrlj, Matthew Purver,
+    Senja Pollak
+  url: publications/pelicon-etal-2021-zero/
+  slug: pelicon-etal-2021-zero
+  pdf: https://www.aclweb.org/anthology/2021.hackashop-1.5.pdf
+  project: http://embeddia.eu
+- year: 2021
+  type: workshop
+  journal: Proceedings of the EACL Workshop on News Media Content Analysis and Automated
+    Report Generation
+  title: 'EMBEDDIA Tools, Datasets and Challenges: Resources and Hackathon Contributions'
+  authors: Senja Pollak, Marko Robnik-Šikonja, Matthew Purver, Michele Boggia, Ravi
+    Shekhar, Marko Pranjić, Salla Salmela, Ivar Krustok, Tarmo Paju, Carl-Gustav Linden,
+    Leo Leppänen, Elaine Zosa, Matej Ulčar, Linda Freiental, Silver Traat, Luis Adrián
+    Cabrera-Diego, Matej Martinc, Nada Lavrač, Blaž Škrlj, Martin Žnidaršič, Andraž
+    Pelicon, Boshko Koloski, Vid Podečan, Janez Kranjc, Shane Sheehan, Emanuela Boros,
+    Jose Moreno, Antoine Doucet, Hannu Toivonen
+  url: publications/pollak-etal-2021-embeddia/
+  slug: pollak-etal-2021-embeddia
+  pdf: https://www.aclweb.org/anthology/2021.hackashop-1.14.pdf
+  project: http://embeddia.eu
+- year: 2021
+  type: conference
+  journal: Proceedings of the 13th International Conference Recent Advances in Natural
+    Language Processing (RANLP)
+  title: 'Not All Comments are Equal: Insights into Comment Moderation from a Topic-Aware
+    Model'
+  authors: Elaine Zosa, Ravi Shekhar, Vanja M Karan, Matthew Purver
+  url: publications/zosa-etal-2021-not/
+  slug: zosa-etal-2021-not
+  project: http://embeddia.eu
+- year: 2021
+  type: article
+  journal: PeerJ Computer Science
+  title: Investigating cross-lingual training for offensive language detection
+  authors: Andraž Pelicon, Ravi Shekhar, Blaž Škrlj, Matthew Purver, Senja Pollak
+  url: publications/pelicon-etal-2021-investigating/
+  slug: pelicon-etal-2021-investigating
+  pdf: https://peerj.com/articles/cs-559.pdf
+  code: https://github.com/EMBEDDIA/cross-lingual_training_for_offensive_language_detection
+  project: http://embeddia.eu
+  doi: https://doi.org/10.7717/peerj-cs.559
+- year: 2020
+  type: article
+  journal: Journal for Language Technology and Computational Linguistics (JLCL)
+  title: 'Automating News Comment Moderation with Limited Resources: Benchmarking
+    in Croatian and Estonian'
+  authors: Ravi Shekhar, Marko Pranjić, Senja Pollak, Andraž Pelicon, Matthew Purver
+  url: publications/shekhar-etal-2020-automating/
+  slug: shekhar-etal-2020-automating
+  pdf: https://jlcl.org/content/2-allissues/1-heft1-2020/jlcl_2020-1_3.pdf
+  project: http://embeddia.eu
+- year: 2019
+  type: conference
+  journal: 'Proceedings of NAACL-HLT 2019 (Volume 1: Long and Short Papers)'
+  title: 'Beyond task success: A closer look at jointly learning to see, ask, and
+    GuessWhat'
+  authors: Ravi Shekhar, Aashish Venkatesh, Tim Baumgärtner, Elia Bruni, Barbara Plank,
+    Raffaella Bernardi, Raquel Fernández
+  url: publications/shekhar-etal-2019-beyond/
+  doi: https://doi.org/10.18653/v1/N19-1265
+  slug: shekhar-etal-2019-beyond
+  pdf: https://www.aclweb.org/anthology/N19-1265.pdf
+  code: https://github.com/shekharRavi/Beyond-Task-Success-NAACL2019
+  project: https://vista-unitn-uva.github.io/
+- year: 2019
+  type: conference
+  journal: 23rd Italian Conference on Computational Linguistics (CLiC-it)
+  title: Jointly Learning to See, Ask, Decide when to Stop, and then GuessWhat
+  authors: Ravi Shekhar, Alberto Testoni, Raquel Fernández, Raffaella Bernardi
+  url: publications/shekhar-etal-2019-jointly/
+  slug: shekhar-etal-2019-jointly
+  pdf: http://ceur-ws.org/Vol-2481/paper66.pdf
+  code: https://github.com/shekharRavi/Beyond-Task-Success-NAACL2019
+  project: https://vista-unitn-uva.github.io/
+- year: 2019
+  type: workshop
+  journal: Proceedings of the 23rd Workshop on the Semantics and Pragmatics of Dialogue
+  title: 'The Devil is in the Detail: A Magnifying Glass for the GuessWhich Visual
+    Dialogue Game'
+  authors: Alberto Testoni, Ravi Shekhar, Raquel Fernández, Raffaella Bernardi
+  url: publications/testoni-etal-2019-devil/
+  slug: testoni-etal-2019-devil
+  pdf: http://semdial.org/anthology/Z19-Testoni_semdial_0005.pdf
+  code: https://github.com/shekharRavi/The-Devil-is-in-the-Detail-SemDial2019
+  project: https://vista-unitn-uva.github.io/
+- year: 2019
+  type: conference
+  journal: Proceedings of the 13th International Conference on Computational Semantics
+  title: Evaluating the Representational Hub of Language and Vision Models
+  authors: Ravi Shekhar, Ece Takmaz, Raquel Fernández, Raffaella Bernardi
+  url: publications/shekhar-etal-2019-evaluating/
+  doi: https://doi.org/10.18653/v1/W19-0418
+  slug: shekhar-etal-2019-evaluating
+  pdf: https://www.aclweb.org/anthology/W19-0418.pdf
+  project: https://vista-unitn-uva.github.io/
+- year: 2018
+  type: workshop
+  journal: Shortcomings in Vision and Language at ECCV
+  title: 'Learning to see from experience: But which experience is more propaedeutic?'
+  authors: Ravi Shekhar, Ece Takmaz, Nikos Kondylidis, Claudio Greco, Raffaella Bernardi,
+    Raquel Fernández
+  url: publications/shekhar-etal-2018-learning/
+  slug: shekhar-etal-2018-learning
+  project: https://vista-unitn-uva.github.io/
+- year: 2018
+  type: conference
+  journal: Proceedings of the 27th International Conference on Computational Linguistics
+  title: 'Ask No More: Deciding when to guess in referential visual dialogue'
+  authors: Ravi Shekhar, Tim Baumgärtner, Aashish Venkatesh, Elia Bruni, Raffaella
+    Bernardi, Raquel Fernández
+  url: publications/shekhar-etal-2018-ask/
+  slug: shekhar-etal-2018-ask
+  pdf: https://www.aclweb.org/anthology/C18-1104.pdf
+  code: https://github.com/shekharRavi/ask-no-more-COLING2018
+  project: https://vista-unitn-uva.github.io/
+- year: 2017
+  type: conference
+  journal: 12th International Conference on Computational Semantics (IWCS)
+  title: 'Vision and Language Integration: Moving beyond Objects'
+  authors: Ravi Shekhar, Sandro Pezzelle, Aurélie Herbelot, Moin Nabi, Enver Sangineto,
+    Raffaella Bernardi
+  url: publications/shekhar-etal-2017-vision/
+  slug: shekhar-etal-2017-vision
+  pdf: https://www.aclweb.org/anthology/W17-6938.pdf
+  project: https://foilunitn.github.io/
+- year: 2017
+  type: workshop
+  journal: 2nd Workshop on Closing the Loop Between Vision and Language (ICCV)
+  title: 'Vision and Language Integration: Moving beyond Objects'
+  authors: Ravi Shekhar, Sandro Pezzelle, Aurélie Herbelot, Moin Nabi, Enver Sangineto,
+    Raffaella Bernardi
+  url: publications/shekhar-etal-2017b-vision/
+  slug: shekhar-etal-2017b-vision
+  project: https://foilunitn.github.io/
+- year: 2017
+  type: conference
+  journal: 'Proceedings of the 55th Annual Meeting of the Association for Computational
+    Linguistics (Volume 1: Long Papers)'
+  title: FOIL it! Find One mismatch between Image and Language caption
+  authors: Ravi Shekhar, Sandro Pezzelle, Yauhen Klimovich, Aurélie Herbelot, Moin
+    Nabi, Enver Sangineto, Raffaella Bernardi
+  url: publications/shekhar-etal-2017-foil/
+  doi: https://doi.org/10.18653/v1/P17-1024
+  slug: shekhar-etal-2017-foil
+  pdf: https://www.aclweb.org/anthology/P17-1024.pdf
+  project: https://foilunitn.github.io/
+- year: 2016
+  type: workshop
+  journal: Proceedings of the 5th Workshop on Vision and Language
+  title: 'Building a Bagpipe with a Bag and a Pipe: Exploring Conceptual Combination
+    in Vision'
+  authors: Sandro Pezzelle, Ravi Shekhar, Raffaella Bernardi
+  url: publications/pezzelle-etal-2016-building/
+  doi: https://doi.org/10.18653/v1/W16-3208
+  slug: pezzelle-etal-2016-building
+  pdf: https://www.aclweb.org/anthology/W16-3208.pdf
+- year: 2013
+  type: conference
+  journal: 12th International Conference on Document Analysis and Recognition
+  title: Document specific sparse coding for word retrieval
+  authors: Ravi Shekhar, CV Jawahar
+  url: publications/shekhar-jawahar-2013-document/
+  slug: shekhar-jawahar-2013-document
+  pdf: https://cvit.iiit.ac.in/images/ConferencePapers/2013/cv_Word-Retrieval.pdf
+  project: http://cvit.iiit.ac.in/projects/documentRetrieval/IRDIA.html
+  doi: https://doi.org/10.1109/ICDAR.2013.132
+- year: 2012
+  type: workshop
+  journal: 10th IAPR International Workshop on Document Analysis Systems
+  title: Word image retrieval using bag of visual words
+  authors: Ravi Shekhar, CV Jawahar
+  url: publications/shekhar-etal-2012-word/
+  slug: shekhar-etal-2012-word
+  pdf: https://cvit.iiit.ac.in/images/ConferencePapers/2012/Ravisekhar2012Word.pdf
+  project: http://cvit.iiit.ac.in/projects/documentRetrieval/IRDIA.html
+  doi: https://doi.org/10.1109/DAS.2012.96
+- year: 2012
+  type: conference
+  journal: Proceedings of the Eighth Indian Conference on Computer Vision, Graphics
+    and Image Processing
+  title: Content level access to digital library of india pages
+  authors: Praveen Krishnan, Ravi Shekhar, CV Jawahar
+  url: publications/krishnan-etal-2012-content/
+  slug: krishnan-etal-2012-content
+  pdf: http://cdn.iiit.ac.in/cdn/cvit.iiit.ac.in/images/ConferencePapers/2012/krishnanICVGIP12_Paper.pdf
+  project: http://cvit.iiit.ac.in/projects/documentRetrieval/IRDIA.html

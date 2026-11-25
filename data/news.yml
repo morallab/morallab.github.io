@@ -1,0 +1,157 @@
+---
+- date: '2026-11-05'
+  date_label: 05 Nov 2026
+  type: Publication
+  title: Congrats Yuchen on 1 paper accepted at ACM MM'26
+  summary: CLARA, on multimodal alignment for hateful video detection, was accepted
+    at ACM Multimedia 2026.
+  url: news/clara-2026/
+  slug: clara-2026
+- date: '2026-10-29'
+  date_label: 29 Oct 2026
+  type: Service
+  title: IMPACT-SPEECH Workshop @EMNLP'26 successfully completed
+  summary: The IMPACT-SPEECH workshop at EMNLP 2026 has successfully completed.
+  url: news/impact-speech-2026-completed/
+  slug: impact-speech-2026-completed
+- date: '2026-10-01'
+  date_label: 01 Oct 2026
+  type: Publication
+  title: Congrats Karthik on 2 papers accepted at IMPACT-SPEECH@EMNLP'26 and SLT'26
+  summary: Karthik’s work on demographic disparities in pruned speech models and audio
+    representation distillation was accepted at IMPACT-SPEECH and SLT 2026.
+  url: news/impact-speech-paper-2026/
+  slug: impact-speech-paper-2026
+- date: '2026-03-23'
+  date_label: 23 Mar 2026
+  type: Service
+  title: IMPACT-SPEECH Workshop @EMNLP'26. Consider submitting your work.
+  summary: The IMPACT-SPEECH workshop at EMNLP 2026 brings together work on speech
+    processing, NLP, machine learning, fairness, ethics, accessibility, and societal
+    impact.
+  url: news/impact-speech-2026/
+  slug: impact-speech-2026
+- date: '2026-03-22'
+  date_label: 22 Mar 2026
+  type: Publication
+  title: Congrats Karthik on 1 paper accepted at Speakable@LREC'26
+  summary: On the Role of Encoder Depth was accepted at the Speakable workshop at
+    LREC 2026—Karthik's first publication.
+  url: news/speakable-2026/
+  slug: speakable-2026
+- date: '2026-02-15'
+  date_label: 15 Feb 2026
+  type: Publication
+  title: 2 papers accepted at LREC'26. Congrats, Yuchen and OasisSimp team
+  summary: Speak in Context and OasisSimp were accepted at the Fifteenth Language
+    Resources and Evaluation Conference.
+  url: news/lrec-2026/
+  slug: lrec-2026
+- date: '2026-01-06'
+  date_label: 06 Jan 2026
+  type: Publication
+  title: Congrats Yuchen on one paper accepted at EACL 2026
+  summary: Language Family Matters was accepted at the 19th Conference of the European
+    Chapter of the Association for Computational Linguistics.
+  url: news/eacl-2026/
+  slug: eacl-2026
+- date: '2026-01-01'
+  date_label: 01 Jan 2026
+  type: Team
+  title: Multiple people joined the team
+  summary: Yuchen, Charlotte, Karthik, Abdul, Sam, Isak, and Manisha joined the team
+    in different capacities from 2023 onwards.
+  url: news/team-2026/
+  slug: team-2026
+- date: '2025-07-28'
+  date_label: 28 Jul 2025
+  type: Publication
+  title: Congrats Olga, Oleksandr and Alexey on the ACL paper
+  summary: Addressing Blind Guessing was accepted at ACL 2025.
+  url: news/acl-2025/
+  slug: acl-2025
+- date: '2025-07-27'
+  date_label: 27 Jul 2025
+  type: Update
+  title: Website update
+  summary: Updates from ELOQUENCE and the arrival of Yuchen, Karthik, and Abdul in
+    new research roles.
+  url: news/gap-2025/
+  slug: gap-2025
+- date: '2024-03-27'
+  date_label: 27 Mar 2024
+  type: Career
+  title: Postdoc opening in the ELOQUENCE project
+  summary: An announcement about a postdoctoral position connected to the EU-funded
+    ELOQUENCE project.
+  url: news/postdoc-2024/
+  slug: postdoc-2024
+- date: '2024-03-26'
+  date_label: 26 Mar 2024
+  type: Publication
+  title: Congratulations to Andraž on LREC-COLING acceptance
+  summary: Denoising Labeled Data for Comment Moderation Using Active Learning was
+    accepted at LREC-COLING 2024.
+  url: news/lrec-coling-2024/
+  slug: lrec-coling-2024
+- date: '2024-02-23'
+  date_label: 23 Feb 2024
+  type: Publication
+  title: One paper accepted in Frontiers in Psychology 2024
+  summary: Power and Vulnerability was accepted in Frontiers in Psychology.
+  url: news/frontiers-psychology-2024/
+  slug: frontiers-psychology-2024
+- date: '2024-01-05'
+  date_label: 05 Jan 2024
+  type: Grant
+  title: EU-funded ELOQUENCE project started
+  summary: The ELOQUENCE project began with a kick-off meeting in Madrid, Spain.
+  url: news/eloquenceai-2024/
+  slug: eloquenceai-2024
+- date: '2023-11-16'
+  date_label: 16 Nov 2023
+  type: Publication
+  title: One paper accepted at ICWSM 2024
+  summary: Making the Pick was accepted at the 18th International AAAI Conference
+    on Web and Social Media.
+  url: news/icwsm-2024/
+  slug: icwsm-2024
+- date: '2023-07-01'
+  date_label: 01 Jul 2023
+  type: Publication
+  title: Congrats Prashant on the ACL paper
+  summary: Tracing Linguistic Markers of Influence in a Large Online Organisation
+    was accepted at ACL 2023.
+  url: news/acl-2023/
+  slug: acl-2023
+- date: '2023-07-01'
+  date_label: 01 Jul 2023
+  type: Publication
+  title: Congrats Mladen for the LEDA dataset paper acceptance
+  summary: LEDA was accepted in Findings of ACL 2023.
+  url: news/findings-acl-2023/
+  slug: findings-acl-2023
+- date: '2023-06-23'
+  date_label: 23 Jun 2023
+  type: Publication
+  title: Congrats Raneem for the IEEE Access paper
+  summary: Target-Oriented Investigation of Online Abusive Attacks was accepted in
+    IEEE Access.
+  url: news/ieee-access-2023/
+  slug: ieee-access-2023
+- date: '2023-02-09'
+  date_label: '09 Feb 2023'
+  type: Publication
+  title: NMT survey for low-resource languages accepted
+  summary: Neural Machine Translation for Low-resource Languages was accepted for
+    publication by ACM.
+  url: news/nmt-survey-2023/
+  slug: nmt-survey-2023
+- date: '2023-01-05'
+  date_label: 05 Jan 2023
+  type: Career
+  title: Started Lecturer position
+  summary: Ravi joined the School of Computer Science and Electronic Engineering at
+    the University of Essex after more than three years at QMUL.
+  url: news/uessex-2023/
+  slug: uessex-2023

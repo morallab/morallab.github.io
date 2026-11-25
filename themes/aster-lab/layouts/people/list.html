@@ -1,0 +1,134 @@
+{{ define "main" }}
+<section class="page shell people-page">
+  {{ partial "back-link.html" (dict "label" "Back to home" "url" "/") }}
+  <div class="page-head"><div><p class="kicker">The collective</p><h1>{{ .Title }}</h1></div><p class="page-dek">{{ .Description }}</p></div>
+
+  <nav class="people-subnav" aria-label="People sections">
+    <a href="#current-members">Current members</a>
+    <a href="#ktp-associates">KTP associates</a>
+    <a href="#long-term-visitors">Long-term visitors</a>
+    <a href="#past-members">Past members</a>
+    <a href="#collaborators">Collaborators</a>
+  </nav>
+
+  {{ $current := slice }}
+  {{ range site.Data.team }}
+    {{ if or (and (eq .group "current") (ne .ktp true)) .also_current }}
+      {{ $current = $current | append . }}
+    {{ end }}
+  {{ end }}
+  {{ $pi := index $current 0 }}
+  <section id="current-members" class="people-section">
+    <div class="people-section-heading"><p class="kicker">In the lab now</p><h2 id="current-members-2">Current members</h2></div>
+    <article class="pi-card reveal">
+      <div class="pi-portrait{{ if $pi.image }} has-photo{{ end }}" role="img" aria-label="Portrait of {{ $pi.name }}"{{ with $pi.image }} style="background-image:url('{{ . | relURL }}')"{{ end }}>{{ if not $pi.image }}<span>PI</span>{{ end }}</div>
+      <div><p class="person-role">{{ $pi.role }}</p><h2>{{ with $pi.author }}{{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}<a href="{{ printf "authors/%s/" $slug | relURL }}">{{ $pi.name }}</a>{{ else }}{{ $pi.name }}{{ end }}</h2><p>{{ $pi.bio }}</p>{{ with $pi.links }}<div class="person-links">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</div>{{ end }}</div>
+    </article>
+    <div class="team-grid">
+      {{ range after 1 $current }}
+      {{ $person := . }}
+      <article class="person-card reveal">
+        <div class="avatar avatar-{{ .tone }}{{ if .image }} has-photo{{ end }}"{{ with .image }} role="img" aria-label="Portrait of {{ $person.name }}" style="background-image:url('{{ . | relURL }}')"{{ end }}>{{ if not .image }}<span>{{ .initials }}</span>{{ end }}</div>
+        <p class="person-role">{{ .role }}</p><h3>{{ with .author }}{{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}<a href="{{ printf "authors/%s/" $slug | relURL }}">{{ $person.name }}</a>{{ else }}{{ .name }}{{ end }}</h3><p>{{ .focus }}</p>
+        {{ with .links }}<div class="person-links">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</div>{{ end }}
+      </article>
+      {{ end }}
+    </div>
+  </section>
+
+  {{ $ktp := where site.Data.team "ktp" true }}
+  <section id="ktp-associates" class="people-section divided-section">
+    <div class="people-section-heading"><p class="kicker">Knowledge Transfer Partnerships</p><h2 id="ktp-associates-2">KTP associates</h2></div>
+    <div class="team-grid">
+      {{ range $ktp }}
+      {{ $person := . }}
+      <article class="person-card reveal">
+        <div class="avatar avatar-{{ .tone }}{{ if .image }} has-photo{{ end }}"{{ with .image }} role="img" aria-label="Portrait of {{ $person.name }}" style="background-image:url('{{ . | relURL }}')"{{ end }}>{{ if not .image }}<span>{{ .initials }}</span>{{ end }}</div>
+        <p class="person-role">{{ .role }}</p><h3>{{ with .author }}{{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}<a href="{{ printf "authors/%s/" $slug | relURL }}">{{ $person.name }}</a>{{ else }}{{ .name }}{{ end }}</h3><p>{{ .focus }}</p>
+        {{ with .links }}<div class="person-links">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</div>{{ end }}
+      </article>
+      {{ end }}
+    </div>
+  </section>
+
+  {{ $visitors := where site.Data.team "visitor" true }}
+  <section id="long-term-visitors" class="people-section divided-section">
+    <div class="people-section-heading"><p class="kicker">Extended research stays</p><h2 id="long-term-visitors-2">Long-term visitors</h2></div>
+    <div class="team-grid">
+      {{ range $visitors }}
+      {{ $person := . }}
+      <article class="person-card reveal">
+        <div class="avatar avatar-{{ .tone }}{{ if .image }} has-photo{{ end }}"{{ with .image }} role="img" aria-label="Portrait of {{ $person.name }}" style="background-image:url('{{ . | relURL }}')"{{ end }}>{{ if not .image }}<span>{{ .initials }}</span>{{ end }}</div>
+        <p class="person-role">{{ .role }}</p><h3>{{ with .author }}{{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}<a href="{{ printf "authors/%s/" $slug | relURL }}">{{ $person.name }}</a>{{ else }}{{ .name }}{{ end }}</h3><p>{{ .focus }}</p>
+        {{ with .links }}<div class="person-links">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</div>{{ end }}
+      </article>
+      {{ end }}
+      {{ if eq (len $visitors) 0 }}<p class="empty-people-note">Long-term visitors will be listed here when confirmed.</p>{{ end }}
+    </div>
+  </section>
+
+  {{ $past := where site.Data.team "group" "past" }}
+  <section id="past-members" class="people-section divided-section">
+    <div class="people-section-heading"><p class="kicker">Previous members and associates</p><h2 id="past-members-2">Past members</h2></div>
+    <div class="team-grid alumni-grid">
+      {{ range $past }}
+      {{ $person := . }}
+      <article class="person-card reveal">
+        <div class="avatar avatar-{{ .tone }}{{ if .image }} has-photo{{ end }}"{{ with .image }} role="img" aria-label="Portrait of {{ $person.name }}" style="background-image:url('{{ . | relURL }}')"{{ end }}>{{ if not .image }}<span>{{ .initials }}</span>{{ end }}</div>
+        <p class="person-role">{{ .role }}</p><h3>{{ with .author }}{{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}<a href="{{ printf "authors/%s/" $slug | relURL }}">{{ $person.name }}</a>{{ else }}{{ .name }}{{ end }}</h3><p>{{ .focus }}</p>
+        {{ with .next_organisation }}
+        <div class="alumni-next-step">
+          <span>Next move</span>
+          {{ with $person.next_url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ with $person.next_role }}<strong>{{ . }} ·</strong>{{ end }}<b>{{ $person.next_organisation }} ↗</b></a>{{ else }}<div>{{ with $person.next_role }}<strong>{{ . }} ·</strong>{{ end }}<b>{{ $person.next_organisation }}</b></div>{{ end }}
+        </div>
+        {{ end }}
+        {{ with .links }}<div class="person-links">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</div>{{ end }}
+      </article>
+      {{ end }}
+      {{ if eq (len $past) 0 }}<p class="empty-people-note">Past members will be listed here as the lab grows.</p>{{ end }}
+    </div>
+  </section>
+
+  {{ $collaborators := where site.Data.team "group" "collaborator" }}
+  <section id="collaborators" class="people-section divided-section">
+    <div class="people-section-heading"><p class="kicker">Present &amp; past</p><h2 id="lab-collaborators">Lab collaborators</h2></div>
+    <div class="collaborator-subgroup">
+      <h3 id="present">Present</h3>
+      <div class="team-grid collaborator-grid">
+        {{ range $name := slice "Michael Kampouridis" "En-Shiun Annie Lee" }}
+          {{ range where $collaborators "name" $name }}{{ partial "person-card.html" . }}{{ end }}
+        {{ end }}
+        {{ range where $collaborators "collaborator_period" "present" }}
+          {{ if not (in (slice "Michael Kampouridis" "En-Shiun Annie Lee") .name) }}{{ partial "person-card.html" . }}{{ end }}
+        {{ end }}
+      </div>
+    </div>
+    <div class="collaborator-subgroup">
+      <h3 id="past">Past</h3>
+      <div class="team-grid collaborator-grid">
+      {{ range $name := slice "Matthew Purver" "Raffaella Bernardi" "Raquel Fernández" "Senja Pollak" "Surangika Ranathunga" "Arkaitz Zubiaga" "Gareth Tyson" }}
+        {{ range where $collaborators "name" $name }}{{ partial "person-card.html" . }}{{ end }}
+      {{ end }}
+      {{ $rankedPast := slice }}
+      {{ range sort (where $collaborators "collaborator_period" "past") "name" }}
+        {{ if not (in (slice "Matthew Purver" "Raffaella Bernardi" "Raquel Fernández" "Senja Pollak" "Surangika Ranathunga" "Arkaitz Zubiaga" "Gareth Tyson") .name) }}
+        {{ $person := . }}
+        {{ $authorName := "" }}
+        {{ range $name, $source := site.Data.authors }}
+          {{ if eq $source $person.author }}{{ $authorName = $name }}{{ end }}
+        {{ end }}
+        {{ $count := 0 }}
+        {{ range site.Data.publications }}
+          {{ $authors := split .authors ", " }}
+          {{ if and (ge (int .year) 2023) (in $authors "Ravi Shekhar") (in $authors $authorName) }}
+            {{ $count = add $count 1 }}
+          {{ end }}
+        {{ end }}
+        {{ $rankedPast = $rankedPast | append (dict "person" $person "count" $count) }}
+        {{ end }}
+      {{ end }}
+      {{ range sort $rankedPast "count" "desc" }}{{ partial "person-card.html" .person }}{{ end }}</div>
+    </div>
+  </section>
+</section>
+{{ end }}

@@ -1,0 +1,49 @@
+---
+- funder: Innovate UK · UKRI
+  scheme: Knowledge Transfer Partnership
+  title: Centerprise KTP
+  period: 2025–2027
+  status: Active
+  role: Co-investigator
+  programme: Applied language intelligence
+  summary: A university–industry knowledge-transfer project applying modern language
+    and learning technology to operational challenges with Centerprise.
+  url: https://www.ukri.org/councils/innovate-uk/
+  funder_url: https://www.ukri.org/councils/innovate-uk/
+  scheme_url: https://www.ukri.org/councils/innovate-uk/guidance-for-applicants/guidance-for-specific-funds/knowledge-transfer-partnership-guidance/
+- funder: Innovate UK · UKRI
+  scheme: Knowledge Transfer Partnership
+  title: Chorus KTP
+  period: 2025–2027
+  status: Active
+  role: Principal investigator
+  programme: Resource-adaptive AI
+  summary: Develops practical, explainable, and resource-aware AI methods with Chorus
+    through a structured knowledge-transfer partnership.
+  url: https://www.ukri.org/councils/innovate-uk/
+  funder_url: https://www.ukri.org/councils/innovate-uk/
+  scheme_url: https://www.ukri.org/councils/innovate-uk/guidance-for-applicants/guidance-for-specific-funds/knowledge-transfer-partnership-guidance/
+- funder: Innovate UK · UKRI
+  scheme: Knowledge Transfer Partnership
+  title: Hivedome KTP
+  period: 2025–2027
+  status: Active
+  role: Co-investigator
+  programme: Efficient speech and language models
+  summary: Connects research on efficient models and domain adaptation with applied
+    product development at Hivedome.
+  url: https://www.ukri.org/councils/innovate-uk/
+  funder_url: https://www.ukri.org/councils/innovate-uk/
+  scheme_url: https://www.ukri.org/councils/innovate-uk/guidance-for-applicants/guidance-for-specific-funds/knowledge-transfer-partnership-guidance/
+- funder: European Union Horizon Europe
+  scheme: ELOQUENCE
+  title: Multilingual, context-aware conversational AI
+  period: 2024–2026
+  status: Active
+  role: Local co-investigator
+  programme: Multilingual speech and dialogue
+  summary: Contributes context-aware and multilingual speech research to ELOQUENCE,
+    a European project advancing safer and more capable conversational AI.
+  url: https://eloquenceai.eu/
+  funder_url: https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en
+  scheme_url: https://eloquenceai.eu/

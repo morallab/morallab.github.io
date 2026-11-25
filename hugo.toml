@@ -1,0 +1,85 @@
+baseURL = "https://morallab.github.io/"
+languageCode = "en-us"
+title = "MoRAL Lab"
+theme = "aster-lab"
+enableRobotsTXT = true
+
+[params]
+  description = "MoRAL Lab at the University of Essex researches multimodal and multilingual AI, efficient speech and language models, fairness, and organizational communication."
+  university = "University of Essex"
+  department = "School of Computer Science and Electronic Engineering"
+  email = "r.shekhar@essex.ac.uk"
+  scholar = "https://scholar.google.co.in/citations?hl=en&user=DaGXwicAAAAJ&view_op=list_works&sortby=pubdate"
+  semanticScholar = "https://www.semanticscholar.org/author/Ravi-Shekhar/145543514?sort=pub-date"
+  universityProfile = "https://www.essex.ac.uk/people/SHEKH52208/Ravi-Shekhar"
+  linkedin = "https://www.linkedin.com/in/rshekhar/"
+  github = "https://github.com/shekharRavi"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[menu]
+  [[menu.main]]
+    name = "Home"
+    url = "/"
+    weight = 10
+  [[menu.main]]
+    name = "News"
+    url = "/news/"
+    weight = 20
+  [[menu.main]]
+    name = "Publications"
+    url = "/publications/"
+    weight = 30
+  [[menu.main]]
+    name = "Research"
+    url = "/research/"
+    weight = 40
+  [[menu.main]]
+    name = "People"
+    url = "/people/"
+    weight = 50
+  [[menu.main]]
+    name = "Join Us"
+    url = "/position/"
+    weight = 60
+  [[menu.main]]
+    name = "Outreach"
+    url = "/outreach/"
+    weight = 70
+
+  [[menu.main]]
+    name = "Gallery"
+    url = "/gallery/"
+    weight = 80
+
+[outputs]
+  home = ["HTML", "RSS", "LLMS", "LLMSFull", "LLMSMarkdown", "LLMSFullMarkdown"]
+  section = ["HTML", "RSS"]
+
+[outputFormats.LLMS]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.LLMSFull]
+  mediaType = "text/plain"
+  baseName = "llms-full"
+  isPlainText = true
+  notAlternative = true
+
+[mediaTypes."text/markdown"]
+  suffixes = ["md"]
+
+[outputFormats.LLMSMarkdown]
+  mediaType = "text/markdown"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.LLMSFullMarkdown]
+  mediaType = "text/markdown"
+  baseName = "llms-full"
+  isPlainText = true
+  notAlternative = true

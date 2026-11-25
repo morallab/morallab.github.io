@@ -1,0 +1,7 @@
+name = "Aster Lab"
+license = "MIT"
+description = "An editorial Hugo theme for academic research groups."
+min_version = "0.115.0"
+
+[author]
+  name = "MoRAL Lab"

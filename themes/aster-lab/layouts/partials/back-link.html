@@ -1,0 +1,3 @@
+{{ $target := .url }}
+{{ if eq $target "/" }}{{ $target = site.Home.RelPermalink }}{{ else }}{{ $target = strings.TrimPrefix "/" $target | relURL }}{{ end }}
+<a class="page-back" href="{{ $target }}">← {{ .label }}</a>

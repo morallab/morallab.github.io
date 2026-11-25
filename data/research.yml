@@ -1,0 +1,76 @@
+---
+- id: multimodal-learning
+  field: Multimodal AI
+  title: Language grounded across modalities
+  summary: Understanding how language connects to visual evidence in images, video,
+    and dialogue.
+  description: We study how models connect language with images and video, and how
+    to tell whether their predictions are grounded in visual evidence. Our work spans
+    visual dialogue, image–caption consistency, selection bias in video question answering,
+    and multimodal hateful-content detection. Papers such as FOIL it!, Addressing
+    Blind Guessing, and CLARA investigate where these systems succeed, take shortcuts,
+    or overlook important context.
+  questions:
+  - How can we distinguish visual understanding from language shortcuts and selection
+    bias?
+  - How can dialogue, contextual evidence, and multimodal alignment improve interpretation?
+- id: multilingual-learning
+  field: Multilingual NLP
+  title: Learning across languages and communities
+  summary: Building datasets and methods for language understanding beyond high-resource
+    languages.
+  description: We develop and evaluate language technologies for multilingual and
+    low-resource settings. Our publications include the OasisSimp and SiTSE text-simplification
+    datasets, a survey of low-resource neural machine translation, and studies of
+    cross-lingual abusive-language detection and code-mixed text classification. We
+    investigate how language differences, data quality, and annotation choices affect
+    transfer and evaluation.
+  questions:
+  - When do cross-lingual models transfer effectively to under-resourced languages?
+  - How can datasets and evaluation reflect language variation and local context?
+- id: resource-adaptive-models
+  field: Speech & efficient AI
+  title: Models that adapt to available resources
+  summary: Adapting speech and language models to limited data, compute, and changing
+    contexts.
+  description: We investigate efficient speech and language models through pruning,
+    parameter-efficient fine-tuning, knowledge distillation, and model adaptation.
+    Our speech research explores encoder depth in SLAM-ASR, audio representation distillation
+    in CARD, and speech–context alignment in Speak in Context. We also examine language-family
+    effects and source-aware adaptation in multilingual ASR, alongside ongoing interests
+    in explainable small language models.
+  questions:
+  - Which model components can be compressed while preserving recognition and understanding?
+  - How can context, distillation, and adaptation improve models under practical resource
+    constraints?
+- id: fair-culturally-aware-ai
+  field: Fair & culturally aware AI
+  title: Learning fairly across demographics and communities
+  summary: Evaluating and reducing unequal outcomes across demographic groups, languages,
+    and communities.
+  description: We examine how model design and adaptation affect fairness in speech
+    and multimodal AI. Our work on Pruning for Efficiency, Paying in Fairness studies
+    demographic disparities in compressed speech models, while InterCorrect investigates
+    intersection-aware correction when merging ASR models. Building on multilingual
+    NLP and abusive-language research, we aim to develop culturally aware evaluation
+    that accounts for different accents, identities, and community perspectives.
+  questions:
+  - How do pruning, fine-tuning, and model merging change demographic and intersectional
+    disparities?
+  - How can evaluation account for cultural context and language variation without
+    reinforcing stereotypes?
+- id: organizational-communication-decision-making
+  field: Organizational communication & decision making
+  title: Organizational Communication and Decision Making
+  summary: Examining influence, participation, and sensitive language in organizational
+    discussions.
+  description: We use natural language processing to study how communication shapes
+    influence and participation in organizations and online communities. Our publications
+    investigate linguistic markers of influence in a large online organization, power
+    and vulnerability in sensitive communication, and professional editors’ comment
+    curation. This work informs our broader interest in how groups deliberate, whose
+    contributions are heard, and how collective decisions take shape.
+  questions:
+  - Which linguistic patterns reveal influence and power in organizational discussions?
+  - How do sensitive language and content curation shape participation and collective
+    decisions?

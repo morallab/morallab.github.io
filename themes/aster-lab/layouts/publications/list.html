@@ -1,0 +1,65 @@
+{{ define "main" }}
+<section class="publication-page">
+  {{ partial "back-link.html" (dict "label" "Back to home" "url" "/") }}
+  <h1>{{ .Title }}</h1>
+  <div class="publication-page-links">
+    <a class="browse-authors" href="{{ "authors/" | relURL }}">Browse author profiles →</a>
+    <a class="browse-authors" href="{{ "publications/all-publications.bib" | relURL }}" download>Download all BibTeX ↓</a>
+  </div>
+  <div class="publication-controls" aria-label="Publication filters">
+    <label class="sr-only" for="publication-search">Search publications</label>
+    <input id="publication-search" class="publication-search" type="search" placeholder="Search..." autocomplete="off">
+    <label class="sr-only" for="publication-type">Filter by type</label>
+    <select id="publication-type" class="publication-select">
+      <option value="all">Type</option>
+      <option value="conference">Conference paper</option>
+      <option value="article">Journal article</option>
+      <option value="workshop">Workshop paper</option>
+      <option value="preprint">Preprint</option>
+    </select>
+    <label class="sr-only" for="publication-year">Filter by year</label>
+    <select id="publication-year" class="publication-select publication-year">
+      <option value="all">Date</option>
+      {{ range (slice "2026" "2025" "2024" "2023" "2022" "2021" "2020" "2019" "2018" "2017" "2016" "2013" "2012") }}<option value="{{ . }}">{{ . }}</option>{{ end }}
+    </select>
+  </div>
+
+  <div id="publication-list" class="citation-list" aria-live="polite">
+    {{ range site.Data.publications }}
+    {{ $bibFile := printf "static/publications/%s/cite.bib" .slug }}
+    {{ $bibtex := readFile $bibFile }}
+    <article class="citation-entry" data-publication data-type="{{ .type }}" data-year="{{ .year }}" data-search="{{ lower (printf "%s %s %s %s" .authors .title .journal .year) }}">
+      <span class="pub-doc-icon" aria-hidden="true">▤</span>
+      <div class="citation-copy">
+        <p class="citation-line"><span class="citation-authors">{{ range $index, $author := split .authors ", " }}{{ if $index }}, {{ end }}{{ with index site.Data.authors $author }}{{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}<a href="{{ printf "authors/%s/" $slug | relURL }}">{{ $author }}</a>{{ else }}{{ $author }}{{ end }}{{ end }}</span> ({{ .year }}). <a class="citation-title" href="{{ .url | relURL }}">{{ .title }}</a>. <em>{{ .journal }}</em>.</p>
+        <div class="citation-actions">
+          {{ with .pdf }}<a href="{{ . }}">PDF</a>{{ end }}
+          <button type="button" data-cite-button data-cite-url="{{ printf "publications/%s/cite.bib" .slug | relURL }}">Cite</button>
+          {{ with .code }}<a href="{{ . }}">Code</a>{{ end }}
+          {{ with .dataset }}<a href="{{ . }}">Dataset</a>{{ end }}
+          {{ with .project }}<a href="{{ . }}">Project</a>{{ end }}
+          {{ with .doi }}<a href="{{ . }}">DOI</a>{{ end }}
+        </div>
+        <template data-citation-template><pre>{{ $bibtex }}</pre></template>
+      </div>
+    </article>
+    {{ end }}
+  </div>
+  <p id="publication-empty" class="publication-empty" hidden>No publications match these filters.</p>
+</section>
+
+<dialog class="citation-dialog citation-dialog--list" data-list-citation-dialog aria-labelledby="list-citation-title">
+  <div class="citation-dialog-card">
+    <header class="citation-dialog-header">
+      <h2 id="list-citation-title">Cite</h2>
+      <button type="button" class="citation-dialog-close" data-list-citation-close aria-label="Close citation window">×</button>
+    </header>
+    <pre class="citation-bibtex"><code data-list-citation-text></code></pre>
+    <div class="citation-dialog-actions citation-dialog-actions--right">
+      <button type="button" data-list-citation-copy>Copy</button>
+      <a href="#" data-list-citation-download download>Download</a>
+      <span class="citation-copy-status" data-list-citation-status role="status" aria-live="polite"></span>
+    </div>
+  </div>
+</dialog>
+{{ end }}

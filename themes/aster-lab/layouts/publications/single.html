@@ -1,0 +1,95 @@
+{{ define "main" }}
+{{ $matches := where site.Data.publications "slug" .Params.publication_slug }}
+{{ $publication := index $matches 0 }}
+{{ $bibFile := printf "static/publications/%s/cite.bib" $publication.slug }}
+{{ $bibtex := readFile $bibFile }}
+<article class="page shell publication-detail-page">
+  <a class="page-back" href="{{ "publications/" | relURL }}">← Back to publications</a>
+  <p class="kicker">{{ $publication.type }} · {{ $publication.year }}</p>
+  <h1>{{ $publication.title }}</h1>
+  <p class="publication-venue">{{ $publication.journal }}</p>
+  <div class="publication-author-list" aria-label="Authors">
+    {{ range $index, $author := split $publication.authors ", " }}{{ if $index }}<span aria-hidden="true">·</span>{{ end }}{{ with index site.Data.authors $author }}{{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}<a href="{{ printf "authors/%s/" $slug | relURL }}">{{ $author }}</a>{{ else }}<span>{{ $author }}</span>{{ end }}{{ end }}
+  </div>
+  <div class="publication-detail-actions">
+    <button type="button" class="citation-open" data-citation-open aria-haspopup="dialog">Cite</button>
+    {{ with $publication.pdf }}<a href="{{ . }}" target="_blank" rel="noopener">PDF ↗</a>{{ end }}
+    {{ with $publication.code }}<a href="{{ . }}" target="_blank" rel="noopener">Code ↗</a>{{ end }}
+    {{ with $publication.dataset }}<a href="{{ . }}" target="_blank" rel="noopener">Dataset ↗</a>{{ end }}
+    {{ with $publication.project }}<a href="{{ . }}" target="_blank" rel="noopener">Project ↗</a>{{ end }}
+    {{ with $publication.doi }}<a href="{{ . }}" target="_blank" rel="noopener">DOI ↗</a>{{ end }}
+  </div>
+  <section class="local-record-note" id="citation"><h2 id="citation-2">Citation</h2><p>{{ $publication.authors }} ({{ $publication.year }}). {{ $publication.title }}. <em>{{ $publication.journal }}</em>.</p></section>
+
+  <dialog class="citation-dialog" data-citation-dialog aria-labelledby="citation-dialog-title">
+    <div class="citation-dialog-card">
+      <header class="citation-dialog-header">
+        <div>
+          <p class="kicker">Citation</p>
+          <h2 id="citation-dialog-title">Copy BibTeX</h2>
+        </div>
+        <button type="button" class="citation-dialog-close" data-citation-close aria-label="Close citation window">×</button>
+      </header>
+      <pre class="citation-bibtex"><code data-citation-text>{{ $bibtex }}</code></pre>
+      <div class="citation-dialog-actions">
+        <button type="button" data-citation-copy>Copy BibTeX</button>
+        <a href="{{ printf "publications/%s/cite.bib" $publication.slug | relURL }}" download>Download .bib</a>
+        <span class="citation-copy-status" data-citation-status role="status" aria-live="polite"></span>
+      </div>
+    </div>
+  </dialog>
+</article>
+<script>
+(() => {
+  const dialog = document.querySelector('[data-citation-dialog]');
+  const openButton = document.querySelector('[data-citation-open]');
+  const closeButton = dialog ? dialog.querySelector('[data-citation-close]') : null;
+  const copyButton = dialog ? dialog.querySelector('[data-citation-copy]') : null;
+  const citation = dialog ? dialog.querySelector('[data-citation-text]') : null;
+  const status = dialog ? dialog.querySelector('[data-citation-status]') : null;
+  if (!dialog || !openButton) return;
+
+  const openDialog = () => {
+    if (typeof dialog.showModal === 'function') dialog.showModal();
+    else {
+      dialog.setAttribute('open', '');
+      dialog.classList.add('is-fallback-open');
+      document.body.classList.add('citation-modal-open');
+    }
+  };
+  const closeDialog = () => {
+    if (typeof dialog.close === 'function') dialog.close();
+    else dialog.removeAttribute('open');
+    dialog.classList.remove('is-fallback-open');
+    document.body.classList.remove('citation-modal-open');
+  };
+
+  openButton.addEventListener('click', openDialog);
+  if (closeButton) closeButton.addEventListener('click', closeDialog);
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) closeDialog();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && dialog.hasAttribute('open')) closeDialog();
+  });
+  if (copyButton && citation && status) copyButton.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(citation.textContent);
+      status.textContent = 'Copied';
+      copyButton.textContent = 'Copied';
+      window.setTimeout(() => {
+        status.textContent = '';
+        copyButton.textContent = 'Copy BibTeX';
+      }, 1800);
+    } catch (_) {
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(citation);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'BibTeX selected — press Ctrl/Cmd+C';
+    }
+  });
+})();
+</script>
+{{ end }}
