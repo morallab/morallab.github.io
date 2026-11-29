@@ -1,6 +1,6 @@
 # MoRAL Lab website
 
-Hugo source for **MoRAL — Multimodal & Resource-Adaptive Learning Lab**, an academic research-group website designed for GitHub Pages.
+Hugo source for **MoRAL — Multimodal & Resource Adaptive Learning Lab**, an academic research-group website designed for GitHub Pages.
 
 This repository contains the complete custom theme. It does not download a separate theme during deployment, so keep and upload the entire `themes/aster-lab/` directory.
 
