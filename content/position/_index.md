@@ -1,6 +1,6 @@
 ---
 title: "Join Us"
-description: "Explore PhD study, postdoctoral fellowships, and research visits at MoRAL."
+description: "Explore PhD study, postdoctoral fellowships, and research visits at MoRAL Lab."
 ---
 
 (This is heavily inspired by Shoaib's [document](https://bashthebuilder.github.io/year-archive/))
@@ -10,7 +10,7 @@ Please read the content below carefully before contacting me for a possible supe
 
 ## Postdoctoral fellowships
 
-I am happy to support strong postdoctoral fellowship applications aligned with MoRAL’s research in multimodal and multilingual AI, efficient speech and language models, fair and culturally aware AI, and organizational communication and decision making.
+I am happy to support strong postdoctoral fellowship applications aligned with MoRAL Lab’s research in multimodal and multilingual AI, efficient speech and language models, fair and culturally aware AI, and organizational communication and decision making.
 
 Schemes to consider include:
 

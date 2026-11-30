@@ -1,7 +1,7 @@
 {{ define "main" }}
 <section class="page shell gallery-page">
   {{ partial "back-link.html" (dict "label" "Back to home" "url" "/") }}
-  <div class="page-head"><div><p class="kicker">Life at MoRAL</p><h1>{{ .Title }}</h1></div><p class="page-dek">{{ .Description }}</p></div>
+  <div class="page-head"><div><p class="kicker">Life at MoRAL Lab</p><h1>{{ .Title }}</h1></div><p class="page-dek">{{ .Description }}</p></div>
   {{ with site.Data.gallery }}
   <div class="gallery-carousel" data-gallery role="region" aria-roledescription="carousel" aria-label="Lab photo gallery" tabindex="0">
     <div class="gallery-stage">
