@@ -4,8 +4,10 @@
       <span></span><span></span><span></span><b>Toggle navigation</b>
     </button>
     <div id="site-nav" class="site-nav">
+      {{ $active := .Section }}
+      {{ if .IsHome }}{{ $active = "" }}{{ else if eq $active "authors" }}{{ $active = "people" }}{{ end }}
       {{ range site.Menus.main }}
-      <a href="{{ .URL | relURL }}" {{ if $.IsMenuCurrent "main" . }}aria-current="page"{{ end }}>{{ .Name }}</a>
+      <a href="{{ .URL | relURL }}" {{ if eq (trim .URL "/") $active }}aria-current="page"{{ end }}>{{ .Name }}</a>
       {{ end }}
     </div>
   </nav>

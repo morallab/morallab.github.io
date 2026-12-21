@@ -12,7 +12,7 @@ University profile: {{ site.Params.universityProfile }}
 ## Research
 {{ range site.Data.research }}
 ### {{ .title }}
-URL: {{ printf "research/#%s" .id | absURL }}
+URL: {{ "research/" | absURL }}#{{ .id }}
 Area: {{ .field }}
 {{ .description }}
 {{ range .questions }}- {{ . }}

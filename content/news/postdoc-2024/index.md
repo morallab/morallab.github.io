@@ -1,6 +1,6 @@
 ---
-title: Postdoc Opening in Eloquence Project
+title: Postdoctoral opening on the ELOQUENCE project
 news_slug: postdoc-2024
 ---
 
-Soon, we will be advertising a postdoc position in EU Funded [Eloquence](https://eloquenceai.eu/) Project. Please get in touch for more details.
+We plan to advertise a postdoctoral position on the EU-funded [ELOQUENCE project](https://eloquenceai.eu/). Please [contact Ravi Shekhar](mailto:r.shekhar@essex.ac.uk) for details.

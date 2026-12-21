@@ -1,8 +1,7 @@
 .publication-page {
-  width: min(988px, 100%);
   min-height: 70vh;
   margin-inline: auto;
-  padding: 102px 15px 90px;
+  padding-block: 102px 90px;
   color: var(--ink);
   font-family: var(--sans);
 }
@@ -125,7 +124,7 @@
 }
 
 @media (max-width: 720px) {
-  .publication-page { padding: 90px 24px 70px; }
+  .publication-page { padding-block: 90px 70px; }
   .publication-page h1 { font-size: 40px; }
   .publication-controls { align-items: stretch; flex-direction: column; }
   .publication-search,
@@ -137,7 +136,7 @@
 }
 
 @media (max-width: 420px) {
-  .publication-page { padding: 82px 18px 58px; }
+  .publication-page { padding-block: 82px 58px; }
   .publication-page h1 { font-size: 36px; overflow-wrap: anywhere; }
   .citation-entry { grid-template-columns: 1fr; font-size: 16px; }
   .pub-doc-icon { display: none; }

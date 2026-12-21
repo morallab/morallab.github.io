@@ -3,12 +3,13 @@
   {{ partial "back-link.html" (dict "label" "Back to home" "url" "/") }}
   <div class="page-head"><div><p class="kicker">The collective</p><h1>{{ .Title }}</h1></div><p class="page-dek">{{ .Description }}</p></div>
 
+  {{ $visitors := where site.Data.team "visitor" true }}
   <nav class="people-subnav" aria-label="People sections">
     <a href="#current-members">Current members</a>
     <a href="#ktp-associates">KTP associates</a>
-    <a href="#long-term-visitors">Long-term visitors</a>
+    {{ if $visitors }}<a href="#long-term-visitors">Long-term visitors</a>{{ end }}
     <a href="#past-members">Past members</a>
-    <a href="#collaborators">Collaborators</a>
+    <a href="#lab-collaborators">Collaborators</a>
   </nav>
 
   {{ $current := slice }}
@@ -19,7 +20,7 @@
   {{ end }}
   {{ $pi := index $current 0 }}
   <section id="current-members" class="people-section">
-    <div class="people-section-heading"><p class="kicker">In the lab now</p><h2 id="current-members-2">Current members</h2></div>
+    <div class="people-section-heading"><p class="kicker">In the lab now</p><h2>Current members</h2></div>
     <article class="pi-card reveal">
       {{ with $pi.author }}
         {{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}
@@ -27,7 +28,7 @@
       {{ end }}
       <div class="pi-portrait{{ if $pi.image }} has-photo{{ end }}" role="img" aria-label="Portrait of {{ $pi.name }}"{{ with $pi.image }} style="background-image:url('{{ . | relURL }}')"{{ end }}>{{ if not $pi.image }}<span>PI</span>{{ end }}</div>
       {{ if $pi.author }}</a>{{ end }}
-      <div><p class="person-role">{{ $pi.role }}</p><h2>{{ with $pi.author }}{{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}<a href="{{ printf "authors/%s/" $slug | relURL }}">{{ $pi.name }}</a>{{ else }}{{ $pi.name }}{{ end }}</h2><p>{{ $pi.bio }}</p>{{ with $pi.links }}<div class="person-links">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</div>{{ end }}</div>
+      <div><p class="person-role">{{ $pi.role }}</p><h2>{{ with $pi.author }}{{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}<a href="{{ printf "authors/%s/" $slug | relURL }}">{{ $pi.name }}</a>{{ else }}{{ $pi.name }}{{ end }}</h2><p>{{ $pi.bio | markdownify }}</p>{{ with $pi.links }}<div class="person-links">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</div>{{ end }}</div>
     </article>
     <div class="team-grid">
       {{ range after 1 $current }}
@@ -38,7 +39,7 @@
 
   {{ $ktp := where site.Data.team "ktp" true }}
   <section id="ktp-associates" class="people-section divided-section">
-    <div class="people-section-heading"><p class="kicker">Knowledge Transfer Partnerships</p><h2 id="ktp-associates-2">KTP associates</h2></div>
+    <div class="people-section-heading"><p class="kicker">Knowledge Transfer Partnerships</p><h2>KTP associates</h2></div>
     <div class="team-grid">
       {{ range $ktp }}
       {{ partial "person-card.html" . }}
@@ -46,20 +47,21 @@
     </div>
   </section>
 
-  {{ $visitors := where site.Data.team "visitor" true }}
+  {{ if $visitors }}
   <section id="long-term-visitors" class="people-section divided-section">
-    <div class="people-section-heading"><p class="kicker">Extended research stays</p><h2 id="long-term-visitors-2">Long-term visitors</h2></div>
+    <div class="people-section-heading"><p class="kicker">Extended research stays</p><h2>Long-term visitors</h2></div>
     <div class="team-grid">
       {{ range $visitors }}
       {{ partial "person-card.html" . }}
       {{ end }}
-      {{ if eq (len $visitors) 0 }}<p class="empty-people-note">Long-term visitors will be listed here when confirmed.</p>{{ end }}
     </div>
   </section>
 
+  {{ end }}
+
   {{ $past := where site.Data.team "group" "past" }}
   <section id="past-members" class="people-section divided-section">
-    <div class="people-section-heading"><p class="kicker">Previous members and associates</p><h2 id="past-members-2">Past members</h2></div>
+    <div class="people-section-heading"><p class="kicker">Previous members and associates</p><h2>Past members</h2></div>
     <div class="team-grid alumni-grid">
       {{ range $past }}
       {{ partial "person-card.html" . }}

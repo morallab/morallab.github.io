@@ -1,6 +1,8 @@
 ---
-title: Congratulation, Andraz on LREC-COLING acceptance
+title: Comment moderation paper accepted at LREC-COLING 2024
 news_slug: lrec-coling-2024
 ---
 
-"Denoising Labeled Data for Comment Moderation Using Active Learning" paper is accepted at The 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING), 2024.
+[Denoising Labeled Data for Comment Moderation Using Active Learning]({{< relref "/publications/pelicon-etal-2024-denoising" >}}) was accepted at LREC-COLING 2024.
+
+Congratulations to Andraž and the team!

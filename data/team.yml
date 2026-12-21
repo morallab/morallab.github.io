@@ -7,8 +7,10 @@
   role: Lab director · Lecturer
   tone: sage
   focus: Multimodal learning · multilingual NLP · conversational AI
-  bio: Ravi Shekhar is a Lecturer (Teaching & Research) in the School of Computer
-    Science and Electronic Engineering at the University of Essex. Previously, he
+  bio: >-
+    [Ravi Shekhar](https://www.essex.ac.uk/people/SHEKH52208/Ravi-Shekhar) is a Lecturer (Teaching & Research) (Assistant Professor) in the
+    [School of Computer Science and Electronic Engineering (CSEE)](https://www.essex.ac.uk/departments/computer-science-and-electronic-engineering)
+    at the [University of Essex](https://www.essex.ac.uk/). Previously, he
     was a postdoctoral researcher at Queen Mary University of London on EMBEDDIA and
     SoDeStream. He holds a PhD from the University of Trento and an MS by Research
     from IIIT Hyderabad.
@@ -58,6 +60,8 @@
   tone: ochre
   focus: Domain-aware knowledge distillation · efficient speech models
   links:
+  - label: Homepage
+    url: https://www.essex.ac.uk/people/KOLLU31803/ganesh-pavan-kartikeya-bharadwaj-kolluri
   - label: LinkedIn
     url: https://www.linkedin.com/in/karthik-bharadhwaj-1998kb/
   - label: Google Scholar
@@ -70,6 +74,8 @@
   tone: peach
   focus: Role-aware and explainable small language models
   links:
+  - label: Homepage
+    url: https://www.essex.ac.uk/people/ADENI11102/Sam-Adeniyi
   - label: LinkedIn
     url: https://www.linkedin.com/in/sam-adeniyi/
   image: images/people/sam-adeniyi.jpeg

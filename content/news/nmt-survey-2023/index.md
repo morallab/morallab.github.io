@@ -1,8 +1,8 @@
 ---
-title: NMT Survey for the low-resource language accepted
+title: Survey of low-resource machine translation accepted for publication in ACM Computing Surveys
 news_slug: nmt-survey-2023
 ---
 
-"Neural Machine Translation for Low-resource Languages: A Survey" paper is in Association for Computing Machinery.
+[Neural Machine Translation for Low-resource Languages: A Survey]({{< relref "/publications/ranathunga-etal-2023-neural" >}}) was accepted for publication in ACM Computing Surveys.
 
-The work started started at ICML Workshop.
+This work began at an ICML workshop.

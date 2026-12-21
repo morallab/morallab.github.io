@@ -1,0 +1,115 @@
+{{ $title := printf "%s | %s" (.Params.seo_title | default .Title) site.Title }}
+{{ $description := .Description | default site.Params.description }}
+{{ $type := "website" }}
+{{ $home := site.Home.Permalink }}
+{{ $lab := dict "@id" (print $home "#lab") "@type" "ResearchOrganization" "name" site.Title "url" $home }}
+{{ $graph := slice }}
+{{ $page := dict "@type" "WebPage" "url" .Permalink "name" .Title }}
+
+{{ if .IsHome }}
+  {{ $title = printf "%s | %s" site.Title site.Params.university }}
+  {{ $description = printf "%s at the %s, led by Dr Ravi Shekhar, researches multimodal AI, speech and language models, low-resource NLP and AI fairness." site.Title site.Params.university }}
+  {{ $lab = merge $lab (dict "alternateName" "Multimodal & Resource Adaptive Learning Lab" "description" $description "parentOrganization" (dict "@type" "CollegeOrUniversity" "name" site.Params.university "url" "https://www.essex.ac.uk/")) }}
+  {{ $page = dict "@type" "WebSite" "name" site.Title "url" $home "publisher" $lab }}
+{{ else if .Params.publication_slug }}
+  {{ $paper := index (where site.Data.publications "slug" .Params.publication_slug) 0 }}
+  {{ $type = "article" }}
+  {{ $title = printf "%s | %s" $paper.title site.Title }}
+  {{ if gt (len (where site.Data.publications "title" $paper.title)) 1 }}
+    {{ $title = printf "%s (%v) | %s" $paper.title $paper.year site.Title }}
+    {{ if gt (len (where (where site.Data.publications "title" $paper.title) "year" $paper.year)) 1 }}
+      {{ $venue := replaceRE "^.*\\(([^()]+)\\)$" "$1" $paper.journal }}
+      {{ $title = printf "%s (%s %v) | %s" $paper.title $venue $paper.year site.Title }}
+    {{ end }}
+  {{ end }}
+  {{ $description = printf "%s (%v). %s. %s." $paper.title $paper.year $paper.journal $paper.authors }}
+  {{ $authors := slice }}
+  <meta name="citation_title" content="{{ $paper.title }}">
+  {{ range split $paper.authors ", " }}
+    <meta name="citation_author" content="{{ . }}">
+    {{ $authors = $authors | append (dict "@type" "Person" "name" .) }}
+  {{ end }}
+  <meta name="citation_publication_date" content="{{ $paper.year }}">
+  {{ if eq $paper.type "article" }}
+    <meta name="citation_journal_title" content="{{ $paper.journal }}">
+  {{ else if in (slice "conference" "workshop") $paper.type }}
+    <meta name="citation_conference_title" content="{{ $paper.journal }}">
+  {{ end }}
+  {{ $page = dict "@type" "ScholarlyArticle" "headline" $paper.title "author" $authors "datePublished" (string $paper.year) "url" .Permalink "isPartOf" (dict "@type" "CreativeWork" "name" $paper.journal) }}
+  {{ with $paper.doi }}
+    <meta name="citation_doi" content="{{ strings.TrimPrefix "https://doi.org/" . }}">
+    {{ $page = merge $page (dict "identifier" .) }}
+  {{ end }}
+  {{ with $paper.pdf }}
+    {{ $pdf := . | absURL }}
+    {{ $page = merge $page (dict "sameAs" $pdf) }}
+    {{ if and (hasPrefix $pdf $.Permalink) (hasSuffix $pdf ".pdf") }}<meta name="citation_pdf_url" content="{{ $pdf }}">{{ end }}
+  {{ end }}
+  {{ with $paper.abstract }}
+    {{ $description = . }}
+    {{ $page = merge $page (dict "abstract" .) }}
+  {{ end }}
+{{ else if and .IsPage (eq .Section "authors") }}
+  {{ $type = "profile" }}
+  {{ $person := dict "@type" "Person" "name" .Title "url" .Permalink }}
+  {{ $description = printf "Publications by %s in the %s bibliography." .Title site.Title }}
+  {{ $focus := "" }}
+  {{ range first 1 (where site.Data.team "author" .Params.source) }}
+    {{ $focus = .focus | default "" }}
+    {{ $description = printf "%s, %s · %s." $.Title .role site.Title }}
+    {{ with .image }}
+      {{ $person = merge $person (dict "image" (. | absURL)) }}
+      <meta property="og:image" content="{{ . | absURL }}">
+    {{ end }}
+  {{ end }}
+  {{ if $focus }}
+    {{ $description = printf "%s %s" $description $focus }}
+  {{ else }}
+    {{ range site.Data.publications }}
+      {{ if in (split .authors ", ") $.Title }}
+        {{ $description = printf "%s Featured paper (%v) — %s" $description .year .title }}
+        {{ break }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  {{ with index site.Data.author_links .Title }}
+    {{ $links := slice }}
+    {{ range slice .homepage .universityProfile .scholar .linkedin }}
+      {{ with . }}{{ $links = $links | append . }}{{ end }}
+    {{ end }}
+    {{ with $links }}{{ $person = merge $person (dict "sameAs" .) }}{{ end }}
+  {{ end }}
+  {{ $page = dict "@type" "ProfilePage" "url" .Permalink "mainEntity" $person }}
+{{ else if .Params.news_slug }}
+  {{ $item := index (where site.Data.news "slug" .Params.news_slug) 0 }}
+  {{ $type = "article" }}
+  {{ $description = $item.summary | default .Plain }}
+  {{ $page = dict "@type" "NewsArticle" "url" .Permalink "headline" $item.title "datePublished" $item.date "publisher" $lab }}
+  {{ with .Params.event }}
+    {{ $event := dict "@type" "Event" "name" .name "startDate" .startdate "location" .location "url" .url }}
+    {{ $page = merge $page (dict "about" $event) }}
+  {{ end }}
+{{ else if eq .Section "research" }}
+  {{ $page = merge $page (dict "keywords" (apply site.Data.research "index" "." "field")) }}
+{{ else if and (eq .Kind "taxonomy") (not .Pages) }}
+  <meta name="robots" content="noindex">
+  {{ $description = printf "%s for %s" .Title site.Title }}
+{{ end }}
+
+{{ if not .IsHome }}
+  {{ $crumbs := slice }}
+  {{ range .Ancestors.Reverse | append . }}
+    {{ $crumbs = $crumbs | append (dict "@type" "ListItem" "position" (add 1 (len $crumbs)) "name" .Title "item" .Permalink) }}
+  {{ end }}
+  {{ $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $crumbs) }}
+{{ end }}
+{{ $description = .Params.seo_description | default $description | plainify | htmlUnescape | truncate 180 | htmlUnescape }}
+{{ $graph = $graph | append (merge $page (dict "description" $description)) }}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:type" content="{{ $type }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph }}</script>

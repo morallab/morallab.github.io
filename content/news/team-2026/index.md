@@ -1,8 +1,6 @@
 ---
-title: Multiple People joined the team.
+title: MoRAL Lab welcomes new team members
 news_slug: team-2026
 ---
 
-2023 onwards, Yuchen, Charlotte, Karthik, Abdul, Sam, Isak, and Manisha joined in different capacities.
-
-Welcome All !!!
+Since 2023, Yuchen, Charlotte, Karthik, Abdul, Sam, Isak and Manisha have joined MoRAL Lab in a range of research roles. Welcome to the team!

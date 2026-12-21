@@ -1,12 +1,9 @@
 ---
-title: Congrats Karthik on 2 papers accepted at IMPACT-SPEECH@EMNLP'26 and SLT'26
+title: Karthik Kolluri’s papers accepted at IMPACT-SPEECH and SLT 2026
 news_slug: impact-speech-paper-2026
 ---
 
-"Pruning for Efficiency, Paying in Fairness: Demographic Disparities in Pruned Speech-LLMs" paper is accepted at the IMPACT-SPEECH Workshop at EMNLP, 2026.
+- [Pruning for Efficiency, Paying in Fairness: Demographic Disparities in Pruned Speech-LLMs]({{< relref "/publications/kolluri-etal-2026-pruning" >}}) — IMPACT-SPEECH at EMNLP 2026
+- [CARD: Cross-component Audio Representation Distillation for Encoder-Free Audio Captioning]({{< relref "/publications/kolluri-etal-2026-card" >}}) — IEEE SLT 2026
 
-"CARD: Cross-component Audio Representation Distillation for Encoder-Free Audio Captioning" paper is accepted at the IEEE Spoken Language Technology Workshop (SLT), 2026.
-
-Congratulations to Karthik and the team!
-
-[IMPACT-SPEECH publication]({{< relref "/publications/kolluri-etal-2026-pruning" >}}) · [SLT publication]({{< relref "/publications/kolluri-etal-2026-card" >}}).
+Congratulations to Karthik and his co-authors!

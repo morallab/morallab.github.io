@@ -12,14 +12,14 @@ University profile: {{ site.Params.universityProfile }}
 {{ end }}
 ## Research directions
 {{ range site.Data.research }}
-- [{{ .title }}]({{ printf "research/#%s" .id | absURL }}): {{ .summary }}
+- [{{ .title }}]({{ "research/" | absURL }}#{{ .id }}): {{ .summary }}
 {{ end }}
 ## Useful sections
 
-- [Current members]({{ "people/#current-members" | absURL }})
-- [Lab collaborators]({{ "people/#lab-collaborators" | absURL }})
-- [Postdoctoral fellowships]({{ "position/#postdoctoral-fellowships" | absURL }})
-- [Industry partnerships]({{ "outreach/#companies-and-industry-partners" | absURL }})
+- [Current members]({{ "people/" | absURL }}#current-members)
+- [Lab collaborators]({{ "people/" | absURL }}#lab-collaborators)
+- [Postdoctoral fellowships]({{ "position/" | absURL }}#postdoctoral-fellowships)
+- [Industry partnerships]({{ "outreach/" | absURL }}#companies-and-industry-partners)
 - [Full text: research, people, grants, publications, news, joining guidance, outreach, and photo captions]({{ "llms-full.md" | absURL }})
 - [Complete BibTeX bibliography]({{ "publications/all-publications.bib" | absURL }})
 - [Sitemap]({{ "sitemap.xml" | absURL }})

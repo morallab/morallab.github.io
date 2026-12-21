@@ -40,6 +40,8 @@ body {
 .avatar.has-photo::after { display: none; }
 .person-card h3 a:hover,
 .pi-card h2 a:hover { color: var(--accent); }
+.pi-card p a { color: inherit; text-decoration: none; transition: color .2s ease; }
+.pi-card p a:hover, .pi-card p a:focus-visible { color: var(--accent); }
 .person-avatar-link { display: block; border-radius: 50%; }
 .person-avatar-link .avatar { transition: opacity .2s, transform .2s; }
 .person-avatar-link:hover .avatar { opacity: .88; transform: scale(.985); }
@@ -58,8 +60,7 @@ body {
 .author-back { display: inline-block; margin-bottom: 42px; color: var(--accent); font: 500 12px/1.5 var(--mono); }
 .page-back { display: inline-block; margin-bottom: 36px; padding-bottom: 3px; border-bottom: 1px solid transparent; color: var(--accent); font: 500 12px/1.5 var(--mono); }
 .page-back:hover { border-bottom-color: currentColor; }
-.publication-detail-page,
-.news-detail-page { max-width: 980px; }
+.publication-detail-page > .local-record-note { max-width: 900px; }
 .publication-detail-page > h1,
 .news-detail-page > h1 { max-width: 900px; margin: 18px 0 22px; font-size: clamp(46px, 7vw, 78px); }
 .publication-venue { max-width: 760px; color: var(--muted); font: 400 22px/1.45 var(--serif); }
@@ -228,6 +229,7 @@ body {
 }
 
 .page-dek {
+  margin: 0;
   color: var(--muted);
   font-family: var(--sans);
   font-size: 17px;
@@ -258,7 +260,22 @@ body {
 }
 
 .person-links a:hover { border-bottom-color: var(--accent); }
-.person-card .person-links { margin-top: 16px; }
+.person-card { display: flex; flex-direction: column; min-width: 0; }
+.person-card .person-links { margin-top: auto; padding-top: 16px; }
+.person-card > p:not(.person-role) { margin-bottom: 0; color: var(--muted); font-size: 14px; }
+.person-card h3, .page-head h1, .people-section-heading h2 { text-wrap: balance; }
+.person-card h3, .person-links a, .source-content a, .news-detail-copy a { overflow-wrap: anywhere; }
+
+/* Keep paragraph edges even without stretching short labels or narrow columns. */
+:is(.hero-summary, .pi-card p:not(.person-role), .source-content p, .news-detail-copy p,
+    .research-detail p:not(.card-type), .local-record-note p, .citation-line, .page-dek) {
+  text-wrap: pretty;
+  text-align: var(--paragraph-align, start);
+  hyphens: auto;
+}
+@media (min-width: 621px) {
+  :root { --paragraph-align: justify; }
+}
 
 .people-subnav {
   position: sticky;

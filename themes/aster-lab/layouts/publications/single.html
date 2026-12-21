@@ -19,7 +19,7 @@
     {{ with $publication.project }}<a href="{{ . }}" target="_blank" rel="noopener">Project ↗</a>{{ end }}
     {{ with $publication.doi }}<a href="{{ . }}" target="_blank" rel="noopener">DOI ↗</a>{{ end }}
   </div>
-  <section class="local-record-note" id="citation"><h2 id="citation-2">Citation</h2><p>{{ $publication.authors }} ({{ $publication.year }}). {{ $publication.title }}. <em>{{ $publication.journal }}</em>.</p></section>
+  <section class="local-record-note" id="citation"><h2>Citation</h2><p>{{ $publication.authors }} ({{ $publication.year }}). {{ $publication.title }}. <em>{{ $publication.journal }}</em>.</p></section>
 
   <dialog class="citation-dialog" data-citation-dialog aria-labelledby="citation-dialog-title">
     <div class="citation-dialog-card">
