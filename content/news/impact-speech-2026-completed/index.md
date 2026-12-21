@@ -1,5 +1,5 @@
 ---
-title: IMPACT-SPEECH Workshop @EMNLP'26 successfully completed
+title: MoRAL Lab co-organizes the IMPACT-SPEECH workshop at EMNLP 2026
 news_slug: impact-speech-2026-completed
 ---
 
