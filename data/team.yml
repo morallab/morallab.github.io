@@ -15,10 +15,8 @@
   links:
   - label: University profile
     url: https://www.essex.ac.uk/people/SHEKH52208/Ravi-Shekhar
-  - label: CSEE
-    url: https://www.essex.ac.uk/departments/computer-science-and-electronic-engineering
-  - label: University of Essex
-    url: https://www.essex.ac.uk/
+  - label: Homepage
+    url: https://shekharravi.github.io/
   - label: Google Scholar
     url: https://scholar.google.co.in/citations?hl=en&user=DaGXwicAAAAJ&view_op=list_works&sortby=pubdate
   - label: LinkedIn
