@@ -22,7 +22,7 @@
 <section class="reference-shell reference-news">
   <p class="section-label">Latest</p>
   <h2 id="news">News</h2>
-  {{ with index site.Data.news 0 }}
+  {{ range first 3 (sort site.Data.news "date" "desc") }}
   <a class="reference-news-card" href="{{ .url | relURL }}">
     <span class="news-badge">{{ .type }} · {{ time.Format "Jan 2006" .date }}</span>
     <p><strong>{{ .title }}</strong> {{ .summary }}</p>
