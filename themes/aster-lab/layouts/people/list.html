@@ -95,11 +95,13 @@
     <div class="collaborator-subgroup">
       <h3 id="present">Present</h3>
       <div class="team-grid collaborator-grid">
-        {{ range $name := slice "Michael Kampouridis" "En-Shiun Annie Lee" }}
-          {{ range where $collaborators "name" $name }}{{ partial "person-card.html" . }}{{ end }}
+        {{ $present := where $collaborators "collaborator_period" "present" }}
+        {{ $firstPresent := slice "Haralambos Mouratidis" "Michael Kampouridis" "En-Shiun Annie Lee" }}
+        {{ range $name := $firstPresent }}
+          {{ range where $present "name" $name }}{{ partial "person-card.html" . }}{{ end }}
         {{ end }}
-        {{ range where $collaborators "collaborator_period" "present" }}
-          {{ if not (in (slice "Michael Kampouridis" "En-Shiun Annie Lee") .name) }}{{ partial "person-card.html" . }}{{ end }}
+        {{ range $present }}
+          {{ if not (in $firstPresent .name) }}{{ partial "person-card.html" . }}{{ end }}
         {{ end }}
       </div>
     </div>
