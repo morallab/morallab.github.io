@@ -65,7 +65,7 @@ URL: {{ .Permalink }}
 ## Gallery
 {{ range site.Data.gallery }}
 ### {{ .title }}
-{{ with .category }}Event: {{ . }}{{ end }}
+{{ with .event | default .category }}Event: {{ . }}{{ end }}
 {{ with .location }}Location: {{ . }}{{ end }}
 Caption: {{ .caption }}
 Image description: {{ .alt }}

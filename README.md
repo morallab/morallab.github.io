@@ -360,10 +360,11 @@ See [GITHUB_DEPLOYMENT.md](GITHUB_DEPLOYMENT.md), then check the repository's **
 ## Add activity and conference photos
 
 The Gallery page (`/gallery/`) displays photos from `data/gallery.yml`.
-Put image files in `static/images/gallery/`, then replace the empty `[]` in the YAML file with records such as:
+Put image files in `static/images/gallery/`, then add records such as:
 
 ```yaml
 - title: "Conference presentation"
+  event: "Conference 2026"
   category: "Conferences"
   date: "2026-11-17"
   location: "City, Country"
@@ -372,4 +373,4 @@ Put image files in `static/images/gallery/`, then replace the empty `[]` in the 
   caption: "Describe the event and the people pictured."
 ```
 
-Add further records starting with `- title:`. Suggested categories are Conferences, Lab activities, Workshops, and Research visits. Photos appear in the order listed in the YAML file. Use the slideshow arrows, left/right keyboard keys, or swipe to browse. Use descriptive alt text and compressed JPEG or WebP files.
+Add further records starting with `- title:`. Use the same `event` value for all photos from one event. If omitted, `category` is used as the event name. Events and photos appear in the order listed in the YAML file. Click a photo to enlarge it, then use the arrows, left/right keyboard keys, or swipe to browse that event. Press Escape or the close button to return to the grid. Use descriptive alt text and compressed JPEG or WebP files.
