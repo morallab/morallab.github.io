@@ -231,7 +231,6 @@ News metadata is stored in `data/news.yml`.
 
 ```yaml
 - date: "2026-08-04"
-  date_label: "04 Aug 2026"
   type: Publication
   title: Example news title
   summary: A short description of the update.
