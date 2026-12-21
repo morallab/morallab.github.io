@@ -11,5 +11,11 @@
   <p class="person-role">{{ .role }}</p>
   <h3>{{ with .author }}{{ $slug := replaceRE "^.*/author/([^/]+)/?$" "$1" . }}<a href="{{ printf "authors/%s/" $slug | relURL }}">{{ $person.name }}</a>{{ else }}{{ .name }}{{ end }}</h3>
   {{ with .focus }}<p>{{ . }}</p>{{ end }}
+  {{ with .next_organisation }}
+  <div class="alumni-next-step">
+    <span>Next move</span>
+    {{ with $person.next_url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ with $person.next_role }}<strong>{{ . }} ·</strong>{{ end }}<b>{{ $person.next_organisation }} ↗</b></a>{{ else }}<div>{{ with $person.next_role }}<strong>{{ . }} ·</strong>{{ end }}<b>{{ $person.next_organisation }}</b></div>{{ end }}
+  </div>
+  {{ end }}
   {{ with .links }}<div class="person-links">{{ range . }}<a href="{{ .url }}" target="_blank" rel="noopener">{{ .label }} ↗</a>{{ end }}</div>{{ end }}
 </article>
