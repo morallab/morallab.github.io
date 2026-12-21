@@ -171,37 +171,39 @@ if (eventCarousel) {
     if (Math.abs(distance) > 60) showEvent(current + (distance < 0 ? 1 : -1));
     touchStart = null;
   }, { passive: true });
+  const gallery = document.querySelector('[data-gallery-dialog]');
+  if (gallery && typeof gallery.showModal === 'function') {
+    setupPhotoViewer(gallery, slides, showEvent);
+  }
 }
 
-// Event photo viewer: enlarge a thumbnail and navigate within its event.
-const gallery = document.querySelector('[data-gallery-dialog]');
-if (gallery && typeof gallery.showModal === 'function') {
+// Browse all photos in carousel order, including across event boundaries.
+function setupPhotoViewer(gallery, slides, showEvent) {
   const image = gallery.querySelector('[data-gallery-image]');
   const caption = gallery.querySelector('[data-gallery-caption]');
   const status = gallery.querySelector('[data-gallery-status]');
   const previous = gallery.querySelector('[data-gallery-prev]');
   const next = gallery.querySelector('[data-gallery-next]');
-  let photos = [];
-  let opener = null;
+  const photos = slides.flatMap(slide => [...slide.querySelectorAll('[data-gallery-photo]')]);
+  const title = gallery.querySelector('[data-gallery-event-title]');
+  previous.disabled = next.disabled = photos.length < 2;
   let current = 0;
   const show = (index) => {
     current = (index + photos.length) % photos.length;
     const photo = photos[current];
+    const group = photo.closest('[data-gallery-event]');
+    if (group.hidden) showEvent(slides.indexOf(group));
+    title.textContent = group.dataset.galleryEvent;
     image.src = photo.href;
     image.alt = photo.querySelector('img').alt;
     caption.textContent = photo.closest('figure').querySelector('figcaption').textContent;
     status.textContent = `${current + 1} / ${photos.length}`;
   };
-  document.querySelectorAll('[data-gallery-photo]').forEach((photo) => {
+  photos.forEach((photo, index) => {
     photo.addEventListener('click', (event) => {
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      const group = photo.closest('[data-gallery-event]');
-      photos = [...group.querySelectorAll('[data-gallery-photo]')];
-      opener = photo;
-      gallery.querySelector('[data-gallery-event-title]').textContent = group.dataset.galleryEvent;
-      previous.disabled = next.disabled = photos.length < 2;
-      show(photos.indexOf(photo));
+      show(index);
       gallery.showModal();
       document.body.classList.add('gallery-modal-open');
     });
@@ -214,7 +216,7 @@ if (gallery && typeof gallery.showModal === 'function') {
   });
   gallery.addEventListener('close', () => {
     document.body.classList.remove('gallery-modal-open');
-    opener?.focus();
+    photos[current].focus();
   });
   gallery.addEventListener('keydown', (event) => {
     if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
