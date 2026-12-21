@@ -13,7 +13,6 @@ enableRobotsTXT = true
   semanticScholar = "https://www.semanticscholar.org/author/Ravi-Shekhar/145543514?sort=pub-date"
   universityProfile = "https://www.essex.ac.uk/people/SHEKH52208/Ravi-Shekhar"
   linkedin = "https://www.linkedin.com/in/rshekhar/"
-  github = "https://github.com/shekharRavi"
 
 [markup.goldmark.renderer]
   unsafe = true

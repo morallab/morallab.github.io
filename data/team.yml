@@ -23,8 +23,6 @@
     url: https://scholar.google.co.in/citations?hl=en&user=DaGXwicAAAAJ&view_op=list_works&sortby=pubdate
   - label: LinkedIn
     url: https://www.linkedin.com/in/rshekhar/
-  - label: GitHub
-    url: https://github.com/shekharRavi
 - name: Yuchen Zhang
   group: current
   initials: YZ
@@ -36,8 +34,6 @@
   links:
   - label: LinkedIn
     url: https://www.linkedin.com/in/yuchen-zhang-447150284/
-  - label: GitHub
-    url: https://github.com/yuchen-zhang-essex
   - label: Google Scholar
     url: https://scholar.google.com/citations?user=mACVkPIAAAAJ&hl=en
 - name: Charlotte Rush
@@ -64,8 +60,6 @@
   links:
   - label: LinkedIn
     url: https://www.linkedin.com/in/karthik-bharadhwaj-1998kb/
-  - label: GitHub
-    url: https://github.com/KarthikKolluriKB
   - label: Google Scholar
     url: https://scholar.google.com/citations?user=mIv1JY0AAAAJ&hl=en
 - name: Sam Adeniyi
@@ -289,8 +283,6 @@
   links:
   - label: Homepage
     url: https://kt.ijs.si/senja_pollak/
-  - label: Homepage
-    url: http://kt.ijs.si/senja_pollak/
   - label: Google Scholar
     url: https://scholar.google.com/citations?user=ffQfesUAAAAJ&hl=en
 - name: Stephen McQuistin
