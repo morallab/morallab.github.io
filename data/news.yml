@@ -68,6 +68,18 @@
     new research roles.
   url: news/gap-2025/
   slug: gap-2025
+- date: '2025-05-08'
+  type: Publication
+  title: SiTSE published in ACM TALLIP
+  summary: The dataset pairs 1,000 complex Sinhala sentences with 3,000 simpler versions written by human annotators.
+  url: news/sitse-2025/
+  slug: sitse-2025
+- date: '2024-09-09'
+  type: Publication
+  title: Study on classifying multilingual text published in World Wide Web
+  summary: The team explored how switching languages and writing systems affects text classification.
+  url: news/world-wide-web-2024/
+  slug: world-wide-web-2024
 - date: '2024-03-27'
   type: Career
   title: Postdoc opening in the ELOQUENCE project
