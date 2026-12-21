@@ -22,7 +22,12 @@
         </figure>
       {{ end }}
       </div>
-      <p class="gallery-event-caption">{{ if eq (len $eventPhotos) 1 }}{{ with index $eventPhotos 0 }}{{ .caption | default .title }}{{ end }}{{ else }}{{ $event }}{{ end }}</p>
+      {{ $first := index $eventPhotos 0 }}
+      <p class="gallery-event-caption">
+        {{- if $first.event_caption -}}{{ $first.event_caption | markdownify }}
+        {{- else if eq (len $eventPhotos) 1 -}}{{ $first.caption | default $first.title }}
+        {{- else -}}{{ $event }}{{- end -}}
+      </p>
     </section>
   {{ end }}
     <div class="gallery-controls">
