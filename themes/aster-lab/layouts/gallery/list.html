@@ -6,24 +6,31 @@
   {{ $photos := . }}
   {{ $events := slice }}
   {{ range $photos }}{{ $events = $events | append (.event | default .category) }}{{ end }}
-  {{ range uniq $events }}
-    {{ $event := . }}
-    <section class="gallery-event" data-gallery-event="{{ $event }}">
-      <h2 id="{{ $event | urlize }}">{{ $event }}</h2>
-      <div class="gallery-grid">
-      {{ range $photos }}
-        {{ if eq (.event | default .category) $event }}
+  {{ $events = uniq $events }}
+  <div class="gallery-carousel" data-gallery-carousel role="region" aria-roledescription="carousel" aria-label="Lab events" tabindex="0">
+  {{ range $index, $event := $events }}
+    {{ $eventPhotos := slice }}
+    {{ range $photos }}{{ if eq (.event | default .category) $event }}{{ $eventPhotos = $eventPhotos | append . }}{{ end }}{{ end }}
+    <section class="gallery-event" data-gallery-event="{{ $event }}" {{ if $index }}hidden{{ end }} role="group" aria-roledescription="slide" aria-label="{{ $event }}">
+      <div class="gallery-grid{{ if eq (len $eventPhotos) 1 }} gallery-grid-single{{ else if eq (len $eventPhotos) 3 }} gallery-grid-three{{ end }}">
+      {{ range $eventPhotos }}
         <figure class="gallery-card">
           <a class="gallery-photo" href="{{ .image | relURL }}" data-gallery-photo aria-label="Enlarge photo: {{ .title }}">
             <img src="{{ .image | relURL }}" alt="{{ .alt }}" loading="lazy" decoding="async">
           </a>
-          <figcaption>{{ .caption | default .title }}</figcaption>
+          <figcaption hidden>{{ .caption | default .title }}</figcaption>
         </figure>
-        {{ end }}
       {{ end }}
       </div>
+      <p class="gallery-event-caption">{{ if eq (len $eventPhotos) 1 }}{{ with index $eventPhotos 0 }}{{ .caption | default .title }}{{ end }}{{ else }}{{ $event }}{{ end }}</p>
     </section>
   {{ end }}
+    <div class="gallery-controls">
+      <button type="button" data-event-prev aria-label="Previous event" {{ if eq (len $events) 1 }}disabled{{ end }}>←</button>
+      <p data-event-status aria-live="polite" aria-atomic="true">1 / {{ len $events }}</p>
+      <button type="button" data-event-next aria-label="Next event" {{ if eq (len $events) 1 }}disabled{{ end }}>→</button>
+    </div>
+  </div>
   <dialog class="gallery-dialog" data-gallery-dialog aria-label="Enlarged event photo">
     <div class="gallery-dialog-header">
       <p data-gallery-event-title></p>

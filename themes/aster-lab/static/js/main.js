@@ -141,6 +141,38 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
+// Event carousel: show one event at a time.
+const eventCarousel = document.querySelector('[data-gallery-carousel]');
+if (eventCarousel) {
+  const slides = [...eventCarousel.querySelectorAll('[data-gallery-event]')];
+  const status = eventCarousel.querySelector('[data-event-status]');
+  let current = 0;
+  const showEvent = (index) => {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => { slide.hidden = i !== current; });
+    status.textContent = `${current + 1} / ${slides.length}`;
+  };
+  eventCarousel.querySelector('[data-event-prev]').addEventListener('click', () => showEvent(current - 1));
+  eventCarousel.querySelector('[data-event-next]').addEventListener('click', () => showEvent(current + 1));
+  eventCarousel.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      if (event.target.closest('[data-gallery-photo]')) eventCarousel.focus();
+      showEvent(current + (event.key === 'ArrowRight' ? 1 : -1));
+    }
+  });
+  let touchStart = null;
+  eventCarousel.addEventListener('touchstart', (event) => {
+    touchStart = event.changedTouches[0].clientX;
+  }, { passive: true });
+  eventCarousel.addEventListener('touchend', (event) => {
+    if (touchStart === null) return;
+    const distance = event.changedTouches[0].clientX - touchStart;
+    if (Math.abs(distance) > 60) showEvent(current + (distance < 0 ? 1 : -1));
+    touchStart = null;
+  }, { passive: true });
+}
+
 // Event photo viewer: enlarge a thumbnail and navigate within its event.
 const gallery = document.querySelector('[data-gallery-dialog]');
 if (gallery && typeof gallery.showModal === 'function') {

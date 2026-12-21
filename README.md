@@ -373,4 +373,4 @@ Put image files in `static/images/gallery/`, then add records such as:
   caption: "Describe the event and the people pictured."
 ```
 
-Add further records starting with `- title:`. Use the same `event` value for all photos from one event. If omitted, `category` is used as the event name. Events and photos appear in the order listed in the YAML file. Click a photo to enlarge it, then use the arrows, left/right keyboard keys, or swipe to browse that event. Press Escape or the close button to return to the grid. Use descriptive alt text and compressed JPEG or WebP files.
+Add further records starting with `- title:`. Use the same `event` value for all photos from one event. If omitted, `category` is used as the event name. The carousel shows one event at a time in the order listed in the YAML file. Use the arrows, left/right keyboard keys or swipe to change events. Click a photo to enlarge it, then navigate through photos within that event. Press Escape or the close button to return to the carousel. Use descriptive alt text and compressed JPEG or WebP files.
