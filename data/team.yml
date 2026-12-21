@@ -332,17 +332,6 @@
     url: https://takelab.fer.hr/mladen/
   - label: Google Scholar
     url: https://scholar.google.com/citations?user=9aZfJjQAAAAJ&hl=en
-- name: Yunfei Long
-  author: https://shekharravi.github.io/author/yunfei-long/
-  initials: YL
-  tone: ochre
-  group: collaborator
-  collaborator_period: past
-  role: Past collaborator
-  image: images/people/yunfei-long.jpg
-  links:
-  - label: Homepage
-    url: https://yunfeilongpoly.github.io/personalprofile.html
 - name: Raffaella Bernardi
   group: collaborator
   collaborator_period: past
