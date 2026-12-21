@@ -701,7 +701,8 @@ body.citation-modal-open::before {
 .gallery-card { margin: 0; min-width: 0; min-height: 0; overflow: hidden; }
 .gallery-photo { display: block; overflow: hidden; position: relative; height: 100%; min-height: 100px; background: #f1eeeb; }
 .gallery-photo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; transition: transform .2s ease; }
-.gallery-event-caption { margin: 0; padding: 10px 20px 0; text-align: center; color: var(--muted); line-height: 1.4; }
+.gallery-event-caption { margin: 0; padding: 10px 20px 0; text-align: center; text-wrap: balance; color: var(--muted); line-height: 1.4; }
+.gallery-event-caption strong { color: var(--ink); font-weight: 600; white-space: nowrap; }
 .gallery-photo:hover img { transform: scale(1.025); }
 .gallery-photo:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
 .gallery-card figcaption { padding: 10px 12px; font-size: 14px; line-height: 1.45; text-align: center; color: var(--muted); }

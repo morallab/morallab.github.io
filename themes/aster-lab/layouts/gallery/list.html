@@ -23,11 +23,7 @@
       {{ end }}
       </div>
       {{ $first := index $eventPhotos 0 }}
-      <p class="gallery-event-caption">
-        {{- if $first.event_caption -}}{{ $first.event_caption | markdownify }}
-        {{- else if eq (len $eventPhotos) 1 -}}{{ $first.caption | default $first.title }}
-        {{- else -}}{{ $event }}{{- end -}}
-      </p>
+      <p class="gallery-event-caption"><strong>{{ site.Title }}</strong>@{{ with $first.event_caption }}{{ . | markdownify }}{{ else }}{{ $event }}{{ end }}</p>
     </section>
   {{ end }}
     <div class="gallery-controls">
