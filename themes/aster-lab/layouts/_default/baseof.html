@@ -24,5 +24,8 @@
   {{ partial "header.html" . }}
   <main id="main">{{ block "main" . }}{{ end }}</main>
   {{ partial "footer.html" . }}
+  {{ if and hugo.IsProduction (eq (urls.Parse site.BaseURL).Hostname "morallab.github.io") }}
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"5d23b9bcc2894f96a18c09b9cd90baf0"}'></script>
+  {{ end }}
 </body>
 </html>
