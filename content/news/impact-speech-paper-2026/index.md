@@ -1,5 +1,5 @@
 ---
-title: Karthik Kolluri’s papers accepted at IMPACT-SPEECH and SLT 2026
+title: Karthik’s papers accepted at IMPACT-SPEECH and SLT 2026
 news_slug: impact-speech-paper-2026
 ---
 

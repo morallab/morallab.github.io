@@ -1,5 +1,5 @@
 ---
-title: Karthik Kolluri’s first paper accepted at Speakable, LREC 2026
+title: Karthik’s first paper accepted at Speakable, LREC 2026
 news_slug: speakable-2026
 ---
 

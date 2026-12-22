@@ -1,5 +1,5 @@
 ---
-title: Ravi Shekhar joins the University of Essex as a lecturer
+title: Ravi joins the University of Essex as a lecturer
 news_slug: uessex-2023
 ---
 
