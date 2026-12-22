@@ -212,6 +212,8 @@ body {
 /* Interior pages inherit the reference site's compact editorial system. */
 .page { padding-block: 118px 96px; }
 .page-head { margin-bottom: 56px; }
+.news-list.full .news-row { align-items: center; padding-block: 18px; text-decoration: none; }
+.news-list.full .news-row:hover, .news-list.full .news-row:focus-visible { color: var(--accent); }
 .page .kicker,
 .page .person-role,
 .page .card-type,

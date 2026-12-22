@@ -12,7 +12,7 @@ enableRobotsTXT = true
   scholar = "https://scholar.google.co.in/citations?hl=en&user=DaGXwicAAAAJ&view_op=list_works&sortby=pubdate"
   semanticScholar = "https://www.semanticscholar.org/author/Ravi-Shekhar/145543514?sort=pub-date"
   universityProfile = "https://www.essex.ac.uk/people/SHEKH52208/Ravi-Shekhar"
-  linkedin = "https://www.linkedin.com/in/rshekhar/"
+  linkedin = "https://www.linkedin.com/company/moral-lab"
 
 [markup.goldmark.renderer]
   unsafe = true

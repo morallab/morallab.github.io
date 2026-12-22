@@ -24,7 +24,7 @@
   <h2 id="news">News</h2>
   {{ range first 3 (sort site.Data.news "date" "desc") }}
   <a class="reference-news-card" href="{{ .url | relURL }}">
-    <span class="news-badge">{{ .type }} · {{ time.Format "Jan 2006" .date }}</span>
+    <time class="news-badge" datetime="{{ .date }}">{{ time.Format "Jan 2006" .date }}</time>
     <p><strong>{{ .title }}</strong></p>
     <span class="news-cta">Read update <b>↗</b></span>
   </a>

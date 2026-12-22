@@ -4,7 +4,11 @@
   <div class="page-head"><div><p class="kicker">Field notes</p><h1>{{ .Title }}</h1></div><p class="page-dek">{{ .Description }}</p></div>
   <div class="news-list full">
     {{ range site.Data.news }}
-    <article class="news-row reveal"><time datetime="{{ .date }}">{{ time.Format "Jan 2006" .date }}</time><div><p class="news-type">{{ .type }}</p><h3>{{ .title }}</h3><p>{{ .summary }}</p></div><a href="{{ .url | relURL }}" aria-label="Read {{ .title }}">↗</a></article>
+    <a class="news-row reveal" href="{{ .url | relURL }}">
+      <time datetime="{{ .date }}">{{ time.Format "Jan 2006" .date }}</time>
+      <h3>{{ .title }}</h3>
+      <span aria-hidden="true">↗</span>
+    </a>
     {{ end }}
   </div>
 </section>
